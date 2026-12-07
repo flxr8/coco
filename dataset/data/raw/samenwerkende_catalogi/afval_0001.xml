@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="UTF-8"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:overheid="http://standaarden.overheid.nl/owms/terms/" xmlns:overheidproduct="http://standaarden.overheid.nl/product/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/zing/srw/ srw-types.xsd"><version>1.2</version><numberOfRecords>4</numberOfRecords><records><record><recordSchema>http://standaarden.overheid.nl/sru/</recordSchema><recordPacking>xml</recordPacking><recordData><gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:overheidtr="http://standaarden.overheid.nl/tr/meta/" xmlns:overheidvb="http://standaarden.overheid.nl/vb/terms" xmlns:overheidvd="http://standaarden.overheid.nl/vd/meta/" xsi:schemaLocation="http://standaarden.overheid.nl/sru gzd.xsd"><originalData><overheidproduct:scproduct owms-version="4.0"><overheidproduct:meta><overheidproduct:owmskern><dcterms:identifier><![CDATA[https://www.denhaag.nl/nl/belastingen/afvalstoffenheffing/]]></dcterms:identifier><dcterms:title><![CDATA[Afvalstoffenheffing]]></dcterms:title><dcterms:language><![CDATA[nl]]></dcterms:language><dcterms:type scheme="overheid:Informatietype">productbeschrijving</dcterms:type><dcterms:modified>2026-08-18</dcterms:modified><dcterms:spatial scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/'s-Gravenhage"><![CDATA['s-Gravenhage]]></dcterms:spatial><overheid:authority scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/'s-Gravenhage"><![CDATA['s-Gravenhage]]></overheid:authority></overheidproduct:owmskern><overheidproduct:owmsmantel><dcterms:audience scheme="overheid:Doelgroep">particulier</dcterms:audience><dcterms:abstract><![CDATA[Ieder huishouden in Den Haag betaalt afvalstoffenheffing. Dat is voor het ophalen en verwerken van afval van de huishoudens. Bedrijven betalen geen afvalstoffenheffing. Zij regelen zelf het ophalen van hun bedrijfsafval. De gebruiker van een woning betaalt afvalstoffenheffing. De gemeente bepaalt hoeveel afvalstoffenheffing u moet betalen. Zij kijkt daarvoor in de Basisregistratie Personen (BRP). Daarin...]]></dcterms:abstract></overheidproduct:owmsmantel><overheidproduct:scmeta><overheidproduct:productID><![CDATA[18624]]></overheidproduct:productID><overheidproduct:onlineAanvragen>ja</overheidproduct:onlineAanvragen><overheidproduct:uniformeProductnaam scheme="overheid:UniformeProductnaam" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/UPL-naam_nog_niet_beschikbaar">UPL-naam nog niet beschikbaar</overheidproduct:uniformeProductnaam></overheidproduct:scmeta></overheidproduct:meta><overheidproduct:body><overheidproduct:productHTML xsi:schemaLocation="http://www.w3.org/1999/xhtml http://www.w3.org/2002/08/xhtml/xhtml1-strict.xsd"/></overheidproduct:body></overheidproduct:scproduct></originalData><enrichedData><authorityScheme>Gemeente</authorityScheme><authorityUri>http://standaarden.overheid.nl/owms/terms/'s-Gravenhage</authorityUri><spatialType>Gemeente</spatialType><spatialUri>http://standaarden.overheid.nl/owms/terms/'s-Gravenhage</spatialUri><uniformeProductnaamUri>http://standaarden.overheid.nl/owms/terms/UPL-naam_nog_niet_beschikbaar</uniformeProductnaamUri></enrichedData></gzd></recordData><recordPosition>1</recordPosition></record><record><recordSchema>http://standaarden.overheid.nl/sru/</recordSchema><recordPacking>xml</recordPacking><recordData><gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:overheidtr="http://standaarden.overheid.nl/tr/meta/" xmlns:overheidvb="http://standaarden.overheid.nl/vb/terms" xmlns:overheidvd="http://standaarden.overheid.nl/vd/meta/" xsi:schemaLocation="http://standaarden.overheid.nl/sru gzd.xsd"><originalData><overheidproduct:scproduct owms-version="4.0"><overheidproduct:meta><overheidproduct:owmskern><dcterms:identifier><![CDATA[https://www.denhaag.nl/nl/afval/ondergrondse-container-adopteren/]]></dcterms:identifier><dcterms:title><![CDATA[Ondergrondse container adopteren]]></dcterms:title><dcterms:language><![CDATA[nl]]></dcterms:language><dcterms:type scheme="overheid:Informatietype">productbeschrijving</dcterms:type><dcterms:modified>2026-11-12</dcterms:modified><dcterms:spatial scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/'s-Gravenhage"><![CDATA['s-Gravenhage]]></dcterms:spatial><overheid:authority scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/'s-Gravenhage"><![CDATA['s-Gravenhage]]></overheid:authority></overheidproduct:owmskern><overheidproduct:owmsmantel><dcterms:audience scheme="overheid:Doelgroep">particulier</dcterms:audience><dcterms:subject scheme="overheid:TaxonomieBeleidsagenda">Natuur en milieu</dcterms:subject><dcterms:abstract><![CDATA[In veel wijken van Den Haag staan ondergrondse containers voor uw huisvuil. U kunt als bewoner gratis een container adopteren. Zo helpt u mee met het schoonhouden van de plek rond deze container. Om u te helpen om de omgeving van de container schoon te houden, krijgt u gratis: Wilt u een container in uw...]]></dcterms:abstract></overheidproduct:owmsmantel><overheidproduct:scmeta><overheidproduct:productID><![CDATA[18637]]></overheidproduct:productID><overheidproduct:onlineAanvragen>ja</overheidproduct:onlineAanvragen><overheidproduct:uniformeProductnaam scheme="overheid:UniformeProductnaam" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/afvalcontainer">afvalcontainer</overheidproduct:uniformeProductnaam></overheidproduct:scmeta></overheidproduct:meta><overheidproduct:body><overheidproduct:productHTML xsi:schemaLocation="http://www.w3.org/1999/xhtml http://www.w3.org/2002/08/xhtml/xhtml1-strict.xsd"/></overheidproduct:body></overheidproduct:scproduct></originalData><enrichedData><authorityScheme>Gemeente</authorityScheme><authorityUri>http://standaarden.overheid.nl/owms/terms/'s-Gravenhage</authorityUri><spatialType>Gemeente</spatialType><spatialUri>http://standaarden.overheid.nl/owms/terms/'s-Gravenhage</spatialUri><uniformeProductnaamUri>http://standaarden.overheid.nl/owms/terms/afvalcontainer</uniformeProductnaamUri></enrichedData></gzd></recordData><recordPosition>2</recordPosition></record><record><recordSchema>http://standaarden.overheid.nl/sru/</recordSchema><recordPacking>xml</recordPacking><recordData><gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:overheidtr="http://standaarden.overheid.nl/tr/meta/" xmlns:overheidvb="http://standaarden.overheid.nl/vb/terms" xmlns:overheidvd="http://standaarden.overheid.nl/vd/meta/" xsi:schemaLocation="http://standaarden.overheid.nl/sru gzd.xsd"><originalData><overheidproduct:scproduct owms-version="4.0"><overheidproduct:meta><overheidproduct:owmskern><dcterms:identifier><![CDATA[https://www.kaagenbraassem.nl/Inwoners_en_ondernemers/Ondernemen/Vergunningen/Horecavergunningen/Alcoholvergunning]]></dcterms:identifier><dcterms:title><![CDATA[Alcoholvergunning]]></dcterms:title><dcterms:language><![CDATA[nl]]></dcterms:language><dcterms:type scheme="overheid:Informatietype">productbeschrijving</dcterms:type><dcterms:modified>2026-06-04</dcterms:modified><dcterms:spatial scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem"><![CDATA[Kaag en Braassem]]></dcterms:spatial><overheid:authority scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem"><![CDATA[Kaag en Braassem]]></overheid:authority></overheidproduct:owmskern><overheidproduct:owmsmantel><dcterms:audience scheme="overheid:Doelgroep">ondernemer</dcterms:audience><dcterms:subject scheme="overheid:TaxonomieBeleidsagenda">Zorg en gezondheid</dcterms:subject><dcterms:abstract><![CDATA[Wilt u als horecabedrijf of als slijtersbedrijf alcoholhoudende drank&nbsp;verstrekken? Dit mag alleen als u in het bezit bent van een alcoholvergunning. Deze vergunning kan worden aangevraagd via de aanvraagformulieren die op de website staan.
+                    
+                    Voorwaarden
+                    
+                    
+                    De aanvraag voor een alcoholvergunning geldt onder andere voor caf&eacute;s, restaurants, kantines, bedrijfsrestaurants en slijterijen.
+                    
+                    De voorwaarden zijn:
+                    
+                    
+                    voor verstrekking van alcohol geldt een leeftijdsgrens&nbsp;van tenminste 18 jaar
+                    verkoop van alcohol in tankstations en niet-levensmiddelenwinkels is verboden
+                    alle leidinggevenden moeten minimaal 21 jaar oud en van onbesproken gedrag zijn
+                    de inrichting waarin het horeca- of slijtersbedrijf plaatsvindt moet aan bepaalde eisen voldoen (o.a. met betrekking tot de oppervlakte en de&nbsp;ventilatie)
+                    als vereniging of stichting moet u beschikken over een bestuursreglement waarin u zich verbindt aan de zogenoemde paracommerci&euml;le voorschriften
+                    er moeten huisregels zijn opgesteld in sport- en andere kantines
+                    barvrijwilligers in sport- en andere kantines moeten een IVA-instructie hebben gevolgd.
+                    
+                    
+                    Ter voorkoming van oneerlijke concurrentie legt de gemeente aan paracommerci&euml;le rechtspersonen (waaronder verenigingen en stichtingen) diverse aanvullende beperkingen op. Deze beperkingen zijn vastgelegd&nbsp;in de&nbsp;Drank- en horecaverordening (overheid.nl).
+                    
+                    
+                    
+                    U mag geen alcohol verstrekken&nbsp;aan personen jonger dan 18 jaar. U kunt de vergunning krijgen als u voldoet aan de volgende voorwaarden:
+                    
+                    
+                    alle leidinggevenden zijn minimaal 21 jaar
+                    alle leidinggevenden zijn van goed levensgedrag
+                    er is altijd minimaal &eacute;&eacute;n leidinggevende aanwezig&nbsp;(voor een paracommerci&euml;le rechtspersoon volstaat een barvrijwilliger met een IVA-instructie)
+                    elke leidinggevende heeft een Verklaring kennis en inzicht sociale hygi&euml;ne&nbsp;(voor een paracommerci&euml;le rechtspersoon is deze eis beperkt tot tenminste twee leidinggevenden)
+                    uw horecabedrijf of slijtersbedrijf voldoet aan bepaalde eisen over de oppervlakte en&nbsp;ventilatie.
+                    
+                    
+                    Voor verenigingen en stichtingen die alcohol verstrekken&nbsp;gelden extra voorwaarden:
+                    
+                    
+                    huisregels ophangen in kantines
+                    instructies voor barvrijwilligers
+                    opstellen van een bestuursreglement (in verband met sociale hygi&euml;ne)
+                    aanvullende regels in de Drank- en Horecaverordening (overheid.nl)&nbsp;over schenktijden, bijeenkomsten van persoonlijke aard en bijeenkomsten voor derden (zie voor aanvullende informatie het onderdeel meer informatie).
+                    
+                    
+                    
+                    Bijzonderheden
+                    
+                    
+                    U moet in het kader van de Alcoholwet (wetten.overheid.nl)&nbsp;een (nieuwe) vergunning aanvragen als:
+                    
+                    
+                    u&nbsp;een horecabedrijf&nbsp;of een slijtersbedrijf wilt starten
+                    u&nbsp;voor een instelling van recreatieve, sportieve, sociaal-culturele, educatieve, levensbeschouwelijke of godsdienstige aard een vergunning wilt om zwak-alcoholhoudende drank te verstrekken
+                    de ondernemersvorm van de horecabedrijf&nbsp;of het slijtersbedrijf wijzigt.
+                    
+                    
+                    Als u de betreffende aanvraagformulieren hebt ingevuld en de gevraagde bescheiden hebt verzameld, kunt u een afspraak maken voor een gesprek. In dit gesprek neemt u samen met de medewerker &#39;APV en bijzondere wetten&#39;&nbsp;de aanvraagformulieren door en wordt dit formulier samen met de gevraagde bescheiden ingenomen.
+                    
+                    Pas als de aanvraagformulieren geheel zijn ingevuld en de betreffende bijlagen zijn ingenomen, kan de gemeente uw aanvraag in behandeling nemen.
+                    
+                    Het besluit of u wel of geen vergunning krijgt, ontvangt u per post via de e-mail. U kunt als aanvrager of als belanghebbende binnen zes weken na het verlenen van het besluit bezwaar maken.&nbsp;Ten aanzien van een vergunning voor een paracommerci&euml;le rechtspersoon geldt een afwijkende procedure. Voor deze vergunning geldt een zienswijzeprocedure. Belanghebbenden kunnen naar aanleiding van de ontwerp-alcoholvergunning een zienswijze indienen. U kunt als belanghebbende binnen zes weken na besluitvorming op de aanvraag voor een paracommerci&euml;le alcoholvergunning, beroep bij de rechtbank Den Haag instellen.
+                    
+                    
+                    Kosten
+                    
+                    
+                    De onderstaande leges worden in rekening gebracht voor het in behandeling nemen van de verschillende aanvragen:
+                    
+                    
+                    Aanvraag alcoholvergunning commercieel horecabedrijf (Model A) &euro; 318,15
+                    Aanvraag alcoholvergunning paracommercieel horecabedrijf (Model B): gratis
+                    
+                    
+                    Aanvraag
+                    
+                    U vraagt de alcoholvergunning aan bij de gemeente via het contactformulier. Geef hierbij aan of het gaat om een commercieel of paracommercieel horecabedrijf. Wij nemen telefonisch contact met u op en sturen u de benodigde formulieren. Vervolgens kunt u de aanvraag indienen.
+                    
+                    Bibob-vragenlijst&nbsp;&nbsp;
+                    
+                    In bepaalde&nbsp;gevallen moet uw aanvraag&nbsp;ook worden&nbsp;getoetst aan de Wet Bibob&nbsp;en moet u&nbsp;de Bibob-vragenlijsten&nbsp;invullen.&nbsp;&nbsp;
+                    
+                    Maak ook een melding Activiteitenbesluit milieubeheer
+                    
+                    Het Rijk heeft in het Activiteitenbesluit (AB) onder andere milieuregels op het gebied van geluid, geur en afval opgenomen. Start u een nieuw horecabedrijf? Doe dan naast de aanvraag van de betreffende vergunning een melding Activiteitenbesluit milieubeheer. U kunt dit regelen via de website van Acititeitenbesluit Internet Module (AIM). U heeft voor het doen van deze melding een plattegrondtekening en (eventueel) een akoestisch onderzoek nodig. Let op: een melding is zaakgebonden. Wanneer eerder een melding is gedaan en de bedrijfsvoering niet is veranderd, dan hoeft u geen nieuwe melding te doen.
+                    
+                    
+                    Meer informatie
+                    
+                    Drank- en horecabeleid op overheid.nl
+                    
+                    Voor vragen&nbsp;over een alcoholvergunning&nbsp;kunt u uw vraag&nbsp;stellen via&nbsp;het contactformulier, met vermelding van&nbsp;uw telefoonnummer.&nbsp;Wij nemen&nbsp;binnen 5 werkdagen contact met u op om uw vraag direct te beantwoorden of om een afspraak te maken.]]></dcterms:abstract></overheidproduct:owmsmantel><overheidproduct:scmeta><overheidproduct:productID><![CDATA[ccff45b7-0045-481d-86db-99b6cebcd515]]></overheidproduct:productID><overheidproduct:onlineAanvragen>nee</overheidproduct:onlineAanvragen><overheidproduct:uniformeProductnaam scheme="overheid:UniformeProductnaam" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/drank-_en_horecavergunning">drank- en horecavergunning</overheidproduct:uniformeProductnaam></overheidproduct:scmeta></overheidproduct:meta><overheidproduct:body><overheidproduct:productHTML xsi:schemaLocation="http://www.w3.org/1999/xhtml http://www.w3.org/2002/08/xhtml/xhtml1-strict.xsd"/></overheidproduct:body></overheidproduct:scproduct></originalData><enrichedData><authorityScheme>Gemeente</authorityScheme><authorityUri>http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem</authorityUri><spatialType>Gemeente</spatialType><spatialUri>http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem</spatialUri><uniformeProductnaamUri>http://standaarden.overheid.nl/owms/terms/drank-_en_horecavergunning</uniformeProductnaamUri></enrichedData></gzd></recordData><recordPosition>3</recordPosition></record><record><recordSchema>http://standaarden.overheid.nl/sru/</recordSchema><recordPacking>xml</recordPacking><recordData><gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:overheidtr="http://standaarden.overheid.nl/tr/meta/" xmlns:overheidvb="http://standaarden.overheid.nl/vb/terms" xmlns:overheidvd="http://standaarden.overheid.nl/vd/meta/" xsi:schemaLocation="http://standaarden.overheid.nl/sru gzd.xsd"><originalData><overheidproduct:scproduct owms-version="4.0"><overheidproduct:meta><overheidproduct:owmskern><dcterms:identifier><![CDATA[https://www.smallingerland.nl/Onderwerpen/Cultuur/Gemeentedichter_van_Smallingerland]]></dcterms:identifier><dcterms:title><![CDATA[Gemeentedichter van Smallingerland]]></dcterms:title><dcterms:language><![CDATA[nl]]></dcterms:language><dcterms:type scheme="overheid:Informatietype">productbeschrijving</dcterms:type><dcterms:modified>2025-12-17</dcterms:modified><dcterms:spatial scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Smallingerland"><![CDATA[Smallingerland]]></dcterms:spatial><overheid:authority scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Smallingerland"><![CDATA[Smallingerland]]></overheid:authority></overheidproduct:owmskern><overheidproduct:owmsmantel><dcterms:audience scheme="overheid:Doelgroep">particulier</dcterms:audience><dcterms:abstract><![CDATA[Smallingerland heeft een eigen gemeentedichter. De gemeentedichter geeft woorden aan wat er leeft in Smallingerland, in po&euml;zie, bij speciale momenten en op onverwachte plekken.
+                    
+                    De gemeentedichter draagt bij aan het culturele en literaire leven in Smallingerland. Hij of zij schrijft gedichten over actuele gebeurtenissen of opvallende onderwerpen binnen de gemeente. Ook het alledaagse leven kan inspiratie zijn voor een gedicht.
+                    
+                    De gedichten worden voorgedragen bij culturele en andere openbare activiteiten. Soms gebeurt dit op uitnodiging, soms op eigen initiatief van de dichter. Inwoners, verenigingen of dorpsbelangen kunnen de gemeentedichter ook vragen om een gedicht voor een speciale gelegenheid, zoals een feest, herdenking of opening.
+                    
+                    Wie is de gemeentedichter?
+                    
+                    Erik de Boer (1991) is geboren en getogen in Drachten, waar hij nog steeds woont en werkt. Hij is beeldend kunstenaar, performer en dichter. Zijn werk beweegt zich tussen grote maatschappelijke thema&rsquo;s en kleine persoonlijke momenten &ndash; altijd met een speelse blik.
+                    
+                    Opvallend in zijn po&euml;zie zijn de taalgrappen, woord- en klankspelingen die soms herhaald worden en de lezer of luisteraar verrassen, verwarren of aan het denken zetten. Erik schrijft zowel in het Nederlands als in het Fries.
+                    
+                    Ook in zijn beeldende kunst kiest hij een eigenzinnige aanpak. Hij gebruikt vaak restmaterialen, kringloopvondsten en gevonden voorwerpen. Zo geeft hij afval een tweede leven, met een duurzame en kunstzinnige betekenis.
+                    
+                    Zijn werk wordt regelmatig omschreven als vriendelijk &eacute;n vervreemdend, met invloeden uit het dada&iuml;sme &ndash; een kunststroming die ook verbonden is met Drachten via Evert en Thijs Rinsema. Erik verbindt graag mensen met taal en dada.
+                    
+                    Sinds de verschijning van zijn tweede dichtbundel Een Waging Pogen organiseert hij de maandelijkse Po&euml;zie Zaterdag in Caf&eacute; Marktzicht, waar allerlei woordkunstenaars hun werk laten horen.
+                    
+                    
+                    Foto: Lara Kool
+                    
+                    Contact met de gemeentedichter
+                    
+                    Wilt u een gedicht aanvragen of contact opnemen met de gemeentedichter?&nbsp;Neem dan contact op met Emma Zuidema, beleidsadviseur kunst &amp; cultuur van de gemeente. Dat kan door een mail te sturen naar gemeente@smallingerland.nl&nbsp;Emma is het aanspreekpunt en stuurt uw aanvraag door naar de gemeentedichter. Als er nog vragen zijn, neemt ze contact met u op. Tijdens het hele proces blijft zij het aanspreekpunt tussen de gemeentedichter en u.
+                    
+                    
+                    
+                    Gedichten van Erik
+                    
+                    
+                    
+                    Klik op de titel van het gedicht om het te lezen.
+                    
+                    
+                    
+                    Dada drama
+                    
+                    
+                    
+                    Dada-drama&hellip;
+                    Dada-drama&hellip;
+                    
+                    Het is een groot dada-darama&hellip;
+                    dat helemaal niemand, echt niemand, echt helemaal niemand dus,
+                    niemand, niemand, niemand, niemand,
+                    jij niet, jij niet, jij niet, jij niet,
+                    u niet, u niet, u niet, u niet,
+                    gij niet, hij niet, zij niet, hun niet, die niet, dat niet,
+                    helemaal niemand,
+                    weet wat dada&iuml;st.
+                    Dada is.
+                    
+                    Dada is ontstaan als een reactie op de Eerste Wereldoorlog.
+                    Net als CoBrA voort kwam uit de Tweede Wereldoorlog.
+                    Maar dat weten we dan allemaal weer wel!
+                    
+                    Beiden wilden ze de gevestigde orde wakker schudden en choqueren.
+                    Echter deed dada dat op een absurdistische manier en CoBrA op een kinderlijke manier.
+                    Maar genoeg over dada. CoBrA. Tralalalala!
+                    
+                    Dada is begonnen in Zurich en rond diezelfde tijd ook een aanverwant in New York.
+                    Toen die twee bewegingen samen kwamen BAM! Internationaal.
+                    Dada kent zijn sporen zelfs in het Friese Dra-dra-dra-dra-drachten.
+                    
+                    Over de oorsprong van de naam dada bestaan vele theorie&euml;n:
+                    Van het welbekende babygeluid dada, tot het met een zakmes willekeurig in een Frans-Duits woordenboek steken en zo bij het Franse woord dada uitkomen, wat toevallig staat voor stokpaardje, dan wel hobbelpaard.
+                    
+                    Wie kent ze niet:
+                    De rrrrr-rrrrr-rrrrr-reli&euml;fs van Hans Arp;
+                    de kots-stok-sokt-kostuums van Hugo Ball
+                    de pis-pis-pis-pis-pispot van Marcel Duchamp;
+                    de fotofo&rsquo;s van Man Ray;
+                    de colla-la-la-la-la-la-lages van Kurt Schwiters;
+                    de publicatie Wat Is Dada? van zelfs, ja Theo van Doesburg?
+                    
+                    Maar ja, wat is dada?
+                    Volgens de grote dada&iuml;sten is dada niets, maar meteen ook alles.
+                    Alles, maar meteen ook niets.
+                    Brandend water, zoals jullie mij nu aankijken.
+                    Verwarring en vermaak, voor zowel iedereen, iedereen, iedereen, als niemand, niemand, niemand.
+                    
+                    
+                    
+                    
+                    
+                    De Hond en het ei
+                    
+                    
+                    
+                    Lezen en schrijven of niet lezen en schrijven, dat is de vraag.
+                    &nbsp;
+                    Met lage letters worden hoge woonden hoge bergen
+                    Met hoge woorden worden lage letters lage dalen
+                    &nbsp;
+                    Wees niet bevreesd als je leest
+                    Veel moois blijft als je schrijft
+                    Kom uit je schulp en vraag hulp
+                    Kom uit je schelp en geef help
+                    &nbsp;
+                    En warempel, de berg wordt een drempel
+                    Het dal een overwinbaar geval
+                    &nbsp;
+                    Wees en lees een dichter
+                    Schrijf en overdrijf
+                    Maak je wereld veel lichter
+                    Zet je fantasie op papier
+                    Als een woordelijk letterdier
+                    &nbsp;
+                    Hmpfff hmpfff
+                    De hond legt een ei
+                    Het is even een bevalling
+                    Maar de hond en het ei zijn blij
+                    Ze lezen elkaar voor en schrijven lekkere boodschappenlijstjes
+                    &nbsp;
+                    Woorden-ijsjes
+                    Lettergrepen-gebak
+                    Medeklinker-koek
+                    Pen-pannekoeken&nbsp;
+                    Papier-patat
+                    &nbsp;
+                    Het maakt niet uit
+                    Het maakt woorden die er mogen zijn
+                    Door ze kans en tijd te geven
+                    Maak je een groter leven
+                    &nbsp;
+                    Net als de hond en het ei
+                    Door gewoon maar te doen, lezen en schrijven wij
+                    
+                    
+                    
+                    
+                    
+                    Drachten
+                    
+                    
+                    
+                    Drachten, wij w88. Maar waarop?
+                    De Lelylijn? Of ben je bang dat hier randstaltige mensen komen?
+                    
+                    Nee, wij w88 op Kurt Schwitters.
+                    101 jaar geleden gaf hij zijn allerlaatste dada performance in hotel De Phoenix.
+                    Hij zal wel weer herrezen zijn, dus ik zocht hem op.
+                    
+                    Ik zocht hem op de Stationsweg, wat ook letterlijk geen station heeft.
+                    In de papagaaienbuurt heb ik me scheel naar hem getuurd.
+                    In de Drachtstervaart heb ik me scheel naar hem gestaart.
+                    Ook bij de mooie gevels boven de winkelpuien.
+                    Bij het (vrijwel) altijd staande slotapplaus in De Lawei.
+                    Bij het feestgedruis op de niet te versmade kade
+                    Bij het gekrijs van een bruisend Simmerdeis
+                    Bij ook nog ja, blues tot black metal in Iduna en alle vormen van horeca
+                    Bij de geitjes die alleen door volwassenen worden geaaid in de naturij
+                    Bij de bankjes in alle parkjes
+                    Bij de muzes van het museum
+                    Bij de beste bied van Nederland
+                    Bij het razende rubber van Dunlop
+                    Bij het klikkende geluid van Philips Philips Philips Philips
+                    Bij groot en klein op het industrieterrein
+                    Bij al dat artistiek in de Sluisfabriek
+                    Bij het avondlicht in caf&eacute; Marktzicht
+                    Ik zocht hem in de diamant van het noorden
+                    Ik zocht hem in het uit de Friese kluiten gewassen dorp.
+                    Ik zocht hem in de stad zonder stadsrechten.
+                    
+                    Hij zal wel met Van Doesburg en de Rinsema&acute;s om skoft zijn.
+                    
+                    Bij het dada-monument liep ik z8jes
+                    Een paar 8jes
+                    
+                    Maar noch het carillon of een kerkklok sloeg het uur Ur-sonate.
+                    
+                    Tot ik d8
+                    Bij die grote 8
+                    &ldquo;Maar w8;
+                    ja, Drachten is dada&rdquo;
+                    
+                    Het is een grote gunst
+                    Dat kurt Schwitters zie: &ldquo;Drachten ist das Paradies f&uuml;r die neue Kunst.&rdquo;
+                    
+                    
+                    
+                    
+                    Ik kan alleen maar smachten&nbsp;&nbsp; &nbsp;&nbsp;
+                    Nog meer voortbrachten
+                    
+                    
+                    Naar de dresscode van 8en
+                    Weet het gemis te verzachten
+                    
+                    
+                    En alle prachten
+                    &nbsp;Als mijn gedachten
+                    
+                    
+                    Wat wij met noeste krachten
+                    Even afdwalen naar het bijzondere Drachten
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    Duurzaamheid
+                    
+                    
+                    
+                    Duurzaamheid is alsof je in de nalatenschap van waspenen pastinaak kweekt.&nbsp;
+                    
+                    Of met de schil van zoete aardappel de gewone een bijzondere jas geeft.&nbsp;
+                    
+                    Ik herkauw de woorden die ik overdag met mijn oren pluk&nbsp;
+                    en melk uit mijn gedachte hernieuwde woorden.&nbsp;
+                    
+                    Ik gebruik niks nieuw;&nbsp;
+                    ik gebruik alles opnieuw.&nbsp;
+                    
+                    Als je morgen besluit dat het vandaag is&nbsp;
+                    is dat net zo zuinig als bewaarde warmte.&nbsp;
+                    
+                    Er gaat niets verloren;&nbsp;
+                    er wordt iets weerloos gekoesterd.&nbsp;
+                    
+                    We zijn in kleine glaasjes dampkringen aan het verzamelen&nbsp;
+                    voor een nieuwe wolk.&nbsp;
+                    
+                    We zijn in kleine bellen adem aan het sparen&nbsp;
+                    voor een volgende zucht.&nbsp;
+                    
+                    We zijn in kleine koektrommeltjes geluiden aan het inhouden&nbsp;
+                    voor toekomstmuziek.&nbsp;
+                    
+                    Er wordt iets weerloos gekoesterd;&nbsp;
+                    voor ooit en om die ooit later te laten worden.
+                    
+                    
+                    
+                    
+                    
+                    Een waging pogen
+                    
+                    
+                    
+                    Laten we met z&rsquo;n allen een waging pogen tot wredevereld.
+                    
+                    Dat we de vredesrook pijpen, een beetje kijbomen en rustuiten.
+                    
+                    Dat we er met volle glazen dure wijn op drinken, uit de geheime wijnkelder genaamd Somewhere Only Wino.
+                    
+                    Dat we een hapjesschaal maken van alle wanhoop en ellende en gulzig gaan eten van dat Worst Kaas Scenario.
+                    
+                    Dat we sjaals dragen die niet zijn gemaakt door kinderhandjes, maar voor straf door mensonterende geldwolven in het spinhuis dat voorheen een beursgebouw was, onder de merknaam Wols of Wolstreet.
+                    
+                    Sluit u allen mee en doet u allen aan, want hoe meer vreugden hoe meer ziel.
+                    
+                    Het is werkelijk stelverontbaar zaanwinnig!
+                    
+                    Maar mijn breek klompt net als mijn poffiekot, want wat baast mijn verschetsing.
+                    
+                    De wereld wil van geen weten ophouden en draaft maar door als een kop zonder kip.
+                    
+                    Buituiten, nietvertigen, nederveren, leedendier, ieumilontverreiniging, handelmissen, cet etera.
+                    
+                    Het is de waakte naarheid.
+                    
+                    Maar laten we blieftuals, al is het kranen met de dweil open, een waging pogen.
+                    
+                    
+                    
+                    
+                    
+                    Meerkoet
+                    
+                    
+                    
+                    Hout houdt niet van houtworm.
+                    Verzaagd zag ik de zingende zaag zwijgen.
+                    Bij tijden bijten de beesten verbeten verder.
+                    Als de meerkoet niet meer in het koemeer meert en de koe niet meer koet.
+                    Slaat het &#39;n ergens op.
+                    Contradictie in thermo ondergoed.
+                    Te ver gezocht, maar toch gevonden.
+                    
+                    
+                    
+                    
+                    
+                    Plons!
+                    
+                    
+                    
+                    De Welle verstelle naar de Sportlaan
+                    En dan nu hier precies op deze dag.
+                    De opening van 3928000 liter water
+                    Onder duurzaam dak en al het gemak
+                    Met onder andere 50 meter zwembaan
+                    
+                    Roetsj, van de glijbaan het water in gaan.
+                    Met een duikvlucht plons tot op de bodem.
+                    Het stroomt als een waterkrachtcentrale.
+                    Wel op tijd weer ademhale.
+                    
+                    Voldaan het water uit gaan
+                    Onder de douche kijken naar je vingertoppen
+                    Die als rozijnen hebben liggen Welle
+                    Toch nog een duik? Nog even een snelle?
+                    
+                    Plons!
+                    
+                    
+                    
+                    
+                    
+                    Raffinejeir 2025
+                    
+                    
+                    
+                    Der komme kultuerskokken &uacute;t Den Haag
+                    Wat sels de hage hjir triljen docht
+                    
+                    Trije turfen stean yn &rsquo;e br&acirc;n
+                    In springend hert stroffelt
+                    En Rotte-volle
+                    
+                    Caf&eacute; Marktzicht knypt in eachje ticht
+                    foar al it &ucirc;nhandige, it is sein&nbsp;
+                    oer it komende ein
+                    
+                    In skouboarch stoart yn mei grut Lawei
+                    en yn in streek hjir tichtby is it Op-einde
+                    
+                    De sl&ucirc;s hat gjin Drachtster vaart meer
+                    en alles wat Boarnburgum Bynt
+                    en De treur-Wilgen fynt
+                    klinkt allinnich noch nei it gekrijs fan in oerferhit Simmerdeis
+                    
+                    Alles wurdt &ocirc;fbrutsen
+                    Der wurdt sels gjin Frysk mear sprutsen
+                    Lit stean Liwwadders
+                    
+                    Smellingerl&acirc;n smelt
+                    klampt him f&ecirc;st oan landmarks
+                    mar glydt as in Dal&iacute;-klok de Smelle Ee yn
+                    
+                    Wy w8sje is te let
+                    sawol de Alde as de Nije Gean
+                    
+                    En wy geane allegear ten&ucirc;nder!
+                    Ja, wy geane allegear ten&ucirc;nder!
+                    Wy geane allegear ten&ucirc;nder!
+                    
+                    Mar &uacute;t de p&uacute;nhopen fan in moadeplak en in kommunikaasjezaak &ucirc;nder in dak
+                    komt de kreativiteit en hoop slopen
+                    
+                    As in Phoenix &uacute;t in &acirc;ld hotel van Schwitters, w&ecirc;r&rsquo;t se sweaters ferkochten
+                    komme nije skeppingen &uacute;t de krochten
+                    en d&ecirc;r bart mear wat se net tochten
+                    
+                    Dat men as werberne W&acirc;ldpiken d&ucirc;nsjend fladderje troch de Papagaaiebuert krassend en sjongend HY, SY, MY, DY!!!
+                    Dat wurdt gjin Finexwijk yn griis, maar een Phoenix-wijk fol pr8, kr8, kleur en geunst.
+                    
+                    Frysk bloed tsjoch op, wy komme wer boppe
+                    klauterje mei kr8en en 8en &uacute;t de groppe
+                    en wurde miskien wol wer in nij paradys foar de njie keunst
+                    
+                    
+                    
+                    
+                    
+                    Smellinger smallinger
+                    
+                    
+                    
+                    Smellinger Smallinger land l&acirc;n
+                    Smellinger Smallinger Smellinger Smallinger land l&acirc;n
+                    Smellinger Smallinger Smellinger Smallinger Smellinger Smallinger land l&acirc;n
+                    
+                    Museum Dracht
+                    8 8 8 8 8
+                    Dracht
+                    8 8 8 8
+                    Dracht
+                    8 8 8
+                    Dracht
+                    8 8
+                    Dracht
+                    8stervaart
+                    
+                    Dr-achtstervaaaaaart skip
+                    Dr-achtster skip in de vaaaaaart skip
+                    Dr-achtster skip in de smelle Eeeeeee skip vaaaaaart skip
+                    Skip sk&ucirc;tsje sk&ucirc;tsje skip skip sk&ucirc;tsje
+                    Smelne&rsquo;s vaaaaaart skip
+                    Smelne&rsquo;s erf vaaaaaart skip
+                    
+                    Erf erf skip
+                    Erf skip
+                    Erf erf
+                    Skip skip
+                    Er
+                    
+                    Vvvvvvvvvvvvvvvvvvvvvv
+                    Vvvvvvvvvvvvvvvvvvvvvv
+                    Vvvvvvvvvvvvvvvvvvvvvv
+                    
+                    Veee veee veee
+                    Vreee Vreee Vreee
+                    
+                    Vreemd
+                    Vreemdeling
+                    Vreemd ding
+                    Vreeniging op reis
+                    
+                    Ssssssssssss
+                    Sssssssssssssssss
+                    Ssssssssssssssssssssss
+                    Sssssssssssssssssssssssssssluisfabriek
+                    
+                    Kyriat
+                    Thalen
+                    Reiding
+                    Raadhuis
+                    
+                    Plein park park plein
+                    Plein park park plein
+                    Plein park park plein
+                    Plein park park plein
+                    Piellips
+                    
+                    La la lala la lala la la
+                    La la lala la lala la la
+                    La la lala la lala la la
+                    La la lala la lala la lawei
+                    Naturij
+                    
+                    IduNA
+                    HoreCA
+                    IduNA
+                    HoreCA
+                    IduNA
+                    HoreCA
+                    IduNA
+                    HoreCA
+                    IduNA
+                    HoreCA
+                    IduNA
+                    HoreCA
+                    IduNA
+                    HoreCA
+                    IduNA
+                    HoreKaaaaade
+                    
+                    Bieb bieb
+                    C&agrave;&agrave;&agrave;&agrave;&agrave;
+                    Bieb bieb
+                    Carrrrr
+                    Bieb bieb
+                    Cariiiii
+                    Bieb bieb
+                    Carilllll
+                    Bieb bieb
+                    Carillooooo
+                    Bieb bieb
+                    Carrillonnnnn
+                    
+                    Wil gen Boornbergum Kort hemmen?
+                    
+                    Om nia, &rsquo;t W&acirc;ldh&ucirc;ske kerk en klokkenstoel De Modderige Bol.
+                    
+                    Draait Moleneid de Leien Veenhoop?
+                    
+                    Wel &egrave;&egrave;&egrave;&egrave;&egrave;, Spijkerdorp Kabouterpad Balorig de Herberg.
+                    
+                    Rooootteeeeevaaaaalleeeee
+                    Hou-tegehageDrachtstercompagnie
+                    
+                    Tike tike tike tike
+                    
+                    Marktzicht, Iesicht; Bys&ucirc;nder Th&uacute;s Polder&ucirc;s.
+                    Het Midden &rsquo;t Landschap.
+                    
+                    Oude GA
+                    Nieuwe GA
+                    GO en GA museum-huizen Van Doesburg-Rinsema
+                    
+                    Op
+                    Einde
+                    
+                    
+                    
+                    
+                    
+                    &nbsp;]]></dcterms:abstract></overheidproduct:owmsmantel><overheidproduct:scmeta><overheidproduct:productID><![CDATA[17be7901-eaa0-4dde-920f-d71d1ca05c01]]></overheidproduct:productID><overheidproduct:onlineAanvragen>nee</overheidproduct:onlineAanvragen></overheidproduct:scmeta></overheidproduct:meta><overheidproduct:body><overheidproduct:productHTML xsi:schemaLocation="http://www.w3.org/1999/xhtml http://www.w3.org/2002/08/xhtml/xhtml1-strict.xsd"/></overheidproduct:body></overheidproduct:scproduct></originalData><enrichedData><authorityScheme>Gemeente</authorityScheme><authorityUri>http://standaarden.overheid.nl/owms/terms/Smallingerland</authorityUri><spatialType>Gemeente</spatialType><spatialUri>http://standaarden.overheid.nl/owms/terms/Smallingerland</spatialUri></enrichedData></gzd></recordData><recordPosition>4</recordPosition></record></records></searchRetrieveResponse>

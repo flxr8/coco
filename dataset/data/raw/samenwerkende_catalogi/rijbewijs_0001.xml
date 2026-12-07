@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?><searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:overheid="http://standaarden.overheid.nl/owms/terms/" xmlns:overheidproduct="http://standaarden.overheid.nl/product/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/zing/srw/ srw-types.xsd"><version>1.2</version><numberOfRecords>5</numberOfRecords><records><record><recordSchema>http://standaarden.overheid.nl/sru/</recordSchema><recordPacking>xml</recordPacking><recordData><gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:overheidtr="http://standaarden.overheid.nl/tr/meta/" xmlns:overheidvb="http://standaarden.overheid.nl/vb/terms" xmlns:overheidvd="http://standaarden.overheid.nl/vd/meta/" xsi:schemaLocation="http://standaarden.overheid.nl/sru gzd.xsd"><originalData><overheidproduct:scproduct owms-version="4.0"><overheidproduct:meta><overheidproduct:owmskern><dcterms:identifier><![CDATA[https://www.gemeentesluis.nl/direct-regelen/paspoort-rijbewijs-en-uittreksels/buitenlandse-akte-inschrijven/]]></dcterms:identifier><dcterms:title><![CDATA[Buitenlandse akte inschrijven]]></dcterms:title><dcterms:language><![CDATA[nl]]></dcterms:language><dcterms:type scheme="overheid:Informatietype">productbeschrijving</dcterms:type><dcterms:modified>2026-01-09</dcterms:modified><dcterms:spatial scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Sluis_(gemeente)"><![CDATA[Sluis]]></dcterms:spatial><overheid:authority scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Sluis_(gemeente)"><![CDATA[Sluis]]></overheid:authority></overheidproduct:owmskern><overheidproduct:owmsmantel><dcterms:audience scheme="overheid:Doelgroep">particulier</dcterms:audience><dcterms:abstract><![CDATA[Heeft u een buitenlandse akte? Dit is een officieel bewijs van een geboorte, huwelijk, partnerschap of overlijden. U kunt uw buitenlandse akte inschrijven bij de gemeente Den Haag. U krijgt dan een Nederlandse akte.&nbsp; Met een Nederlandse akte kunt u sommige zaken makkelijker regelen. Zoals het aanvragen van een afschrift of (internationaal) uittreksel.&nbsp; Direct regelen U kunt uw buitenlandse akte&hellip;]]></dcterms:abstract></overheidproduct:owmsmantel><overheidproduct:scmeta><overheidproduct:productID><![CDATA[372]]></overheidproduct:productID><overheidproduct:onlineAanvragen>nee</overheidproduct:onlineAanvragen></overheidproduct:scmeta></overheidproduct:meta><overheidproduct:body><overheidproduct:productHTML xsi:schemaLocation="http://www.w3.org/1999/xhtml http://www.w3.org/2002/08/xhtml/xhtml1-strict.xsd"/></overheidproduct:body></overheidproduct:scproduct></originalData><enrichedData><authorityScheme>Gemeente</authorityScheme><authorityUri>http://standaarden.overheid.nl/owms/terms/Sluis_(gemeente)</authorityUri><spatialType>Gemeente</spatialType><spatialUri>http://standaarden.overheid.nl/owms/terms/Sluis_(gemeente)</spatialUri></enrichedData></gzd></recordData><recordPosition>1</recordPosition></record><record><recordSchema>http://standaarden.overheid.nl/sru/</recordSchema><recordPacking>xml</recordPacking><recordData><gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:overheidtr="http://standaarden.overheid.nl/tr/meta/" xmlns:overheidvb="http://standaarden.overheid.nl/vb/terms" xmlns:overheidvd="http://standaarden.overheid.nl/vd/meta/" xsi:schemaLocation="http://standaarden.overheid.nl/sru gzd.xsd"><originalData><overheidproduct:scproduct owms-version="4.0"><overheidproduct:meta><overheidproduct:owmskern><dcterms:identifier><![CDATA[https://www.smallingerland.nl/Onderwerpen/Paspoort_rijbewijs_uittreksels/Buitenlandse_brondocumenten_inleveren]]></dcterms:identifier><dcterms:title><![CDATA[Buitenlandse brondocumenten inleveren]]></dcterms:title><dcterms:language><![CDATA[nl]]></dcterms:language><dcterms:type scheme="overheid:Informatietype">productbeschrijving</dcterms:type><dcterms:modified>2026-05-11</dcterms:modified><dcterms:spatial scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Smallingerland"><![CDATA[Smallingerland]]></dcterms:spatial><overheid:authority scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Smallingerland"><![CDATA[Smallingerland]]></overheid:authority></overheidproduct:owmskern><overheidproduct:owmsmantel><dcterms:audience scheme="overheid:Doelgroep">particulier</dcterms:audience><dcterms:abstract><![CDATA[Heeft u een offici&euml;le akte of een officieel document uit het buitenland, dan moet u deze gegevens laten verwerken in de BRP (Basisregistratie Personen). Deze akten en documenten noemt de gemeente brondocumenten.
+                    
+                    Maak een afspraak met de gemeente om de gegevens te laten verwerken.
+                    
+                    Maak afspraak
+                    
+                    Voorbeelden van akten en documenten
+                    
+                    
+                    geboorteakte
+                    huwelijksakte
+                    echtscheidingsakte
+                    overlijdensakte
+                    adoptieakte
+                    verklaring van uw burgerlijke staat
+                    verklaring van uw nationaliteit
+                    
+                    
+                    Hoe werkt het
+                    
+                    
+                    Maak eerst online een afspraak om de documenten in te leveren. Lukt het net om online een afspraak te maken? Bel dan het gemeentehuis op 0512 581 234.
+                    Het originele document wordt door de gemeente ingenomen voor controle. Bij twijfel sturen we het document naar de IND voor onderzoek. U ontvangt een ontvangstbevestiging van de gemeente. Dit kan enkele weken duren.
+                    Buitenlandse aktes moeten in de meeste gevallen geschikt gemaakt worden voor gebruik in Nederland. Dit noemen we legaliseren.&nbsp;Of u een document moet legaliseren en hoe dat moet, leest u op de website van de Rijksoverheid. Of bel de gemeente.
+                    Buitenlandse documenten die niet in het Nederlands, Engels, Frans of Duits zijn opgesteld, moet u laten vertalen in het Nederlands, Engels, Frans of Duits door een be&euml;digde tolk/vertaler.&nbsp;Zoek een vertaler in het Register van be&euml;digde tolken en vertalers.
+                    Vertaling mag alleen n&aacute; legalisatie gebeuren, zodat de legalisatie ook vertaald wordt. U moet zelf voor de vertaling door een be&euml;digde vertaler zorgen. U moet zelf de kosten voor de vertaling betalen. Het originele brondocument en de vertaling moeten &eacute;&eacute;n geheel vormen.
+                    Als een document in het buitenland vertaald is, moet ook de handtekening van de vertaler gelegaliseerd zijn. Voor meer informatie over legalisatie belt u de gemeente.
+                    Let op: veel instanties accepteren geen documenten die ouder zijn dan 6 maanden.
+                    Als een akte is ingeschreven bij de Burgerlijke Stand in Den Haag, dan moet u daar een afschrift of uittreksel opvragen.
+                    
+                    
+                    Meenemen naar de afspraak
+                    
+                    
+                    Een geldig identiteitsbewijs (paspoort, identiteitskaart of rijbewijs).
+                    Het originele document dat ingeleverd moet worden en eventueel de vertaling hiervan.
+                    
+                    
+                    Kosten
+                    
+                    Het inleveren van buitenlandse brondocumenten is gratis.]]></dcterms:abstract></overheidproduct:owmsmantel><overheidproduct:scmeta><overheidproduct:productID><![CDATA[b0b50ea8-256d-4086-9641-7cfd2e46ddcb]]></overheidproduct:productID><overheidproduct:onlineAanvragen>nee</overheidproduct:onlineAanvragen></overheidproduct:scmeta></overheidproduct:meta><overheidproduct:body><overheidproduct:productHTML xsi:schemaLocation="http://www.w3.org/1999/xhtml http://www.w3.org/2002/08/xhtml/xhtml1-strict.xsd"/></overheidproduct:body></overheidproduct:scproduct></originalData><enrichedData><authorityScheme>Gemeente</authorityScheme><authorityUri>http://standaarden.overheid.nl/owms/terms/Smallingerland</authorityUri><spatialType>Gemeente</spatialType><spatialUri>http://standaarden.overheid.nl/owms/terms/Smallingerland</spatialUri></enrichedData></gzd></recordData><recordPosition>2</recordPosition></record><record><recordSchema>http://standaarden.overheid.nl/sru/</recordSchema><recordPacking>xml</recordPacking><recordData><gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:overheidtr="http://standaarden.overheid.nl/tr/meta/" xmlns:overheidvb="http://standaarden.overheid.nl/vb/terms" xmlns:overheidvd="http://standaarden.overheid.nl/vd/meta/" xsi:schemaLocation="http://standaarden.overheid.nl/sru gzd.xsd"><originalData><overheidproduct:scproduct owms-version="4.0"><overheidproduct:meta><overheidproduct:owmskern><dcterms:identifier><![CDATA[https://www.kaagenbraassem.nl/Inwoners_en_ondernemers/Paspoort_rijbewijs_en_uittreksels/Paspoort]]></dcterms:identifier><dcterms:title><![CDATA[Paspoort]]></dcterms:title><dcterms:language><![CDATA[nl]]></dcterms:language><dcterms:type scheme="overheid:Informatietype">productbeschrijving</dcterms:type><dcterms:modified>2026-08-04</dcterms:modified><dcterms:spatial scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem"><![CDATA[Kaag en Braassem]]></dcterms:spatial><overheid:authority scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem"><![CDATA[Kaag en Braassem]]></overheid:authority></overheidproduct:owmskern><overheidproduct:owmsmantel><dcterms:audience scheme="overheid:Doelgroep">particulier</dcterms:audience><dcterms:subject scheme="overheid:TaxonomieBeleidsagenda">Recht</dcterms:subject><dcterms:abstract><![CDATA[Het paspoort is een officieel en wereldwijd erkend document waarmee u zich kunt identificeren en waarmee u naar het buitenland kunt reizen.&nbsp;Iedereen vanaf 14 jaar is verplicht een eigen identiteitskaart of paspoort te hebben.
+                    
+                    Een paspoort voor volwassenen is 10 jaar geldig. Kinderen (van 0 tot 18 jaar) hebben een eigen paspoort of identiteitskaart nodig als ze naar het buitenland reizen. Dit paspoort is 5 jaar geldig.
+                    
+                    Vraag op tijd aan: door drukte duurt het een paar weken voor u een paspoort kunt aanvragen. Meer informatie hierover leest u op deze webpagina.&nbsp;
+                    
+                    
+                    
+                    Aanvragen en meenemen
+                    
+                    
+                    
+                    Een paspoort aanvragen en ophalen doet u zelf (dit geldt ook voor minderjarigen, uw kind moet aanwezig zijn bij het aanvragen en bij het ophalen). Voor het aanvragen of ophalen van een nieuw paspoort maakt u&nbsp;een afspraak. Voor iedere persoon moet een aparte afspraak gemaakt worden. U betaalt de kosten bij het aanvragen. Het paspoort ligt na 6 werkdagen voor u klaar.
+                    
+                    Wat neemt u mee
+                    
+                    Neem het volgende mee als u uw paspoort komt aanvragen:
+                    
+                    
+                    alle paspoorten en ID-kaarten die u heeft. Ook als ze verlopen of buitenlands zijn. (Documenten die eerder met gaten ongeldig zijn gemaakt hoeft u niet mee te nemen).
+                    1 pasfoto in kleur die voldoet aan de&nbsp;pasfoto-eisen op rijksoverheid.nl&nbsp;en die niet ouder is dan 6 maanden. We adviseren om pasfoto&#39;s bij een vakfotograaf te laten maken.
+                    voor kinderen jonger dan 18 jaar: toestemming van beide ouders&nbsp;of van degene die alleen het gezag over het kind heeft.
+                    -&nbsp;Dit kan online met het formulier&nbsp;Toestemming reisdocument voor kinderen via onlineregelen.kaagenbraassem.nl, u&nbsp;logt in met DigiD.
+                    -&nbsp;Heeft u geen DigiD? Geef dan schriftelijk toestemming, aan de hand van dit formulier&nbsp;van Nederland Wereldwijd.&nbsp;Er is hierbij&nbsp;een kopie legitimatiebewijs nodig van degene die het gezag over het kind heeft.
+                    -&nbsp;Kan of wil &eacute;&eacute;n van de ouders geen toestemming geven? Dan kunt u via&nbsp;www.rechtspraak.nl&nbsp;vervangende toestemming voor een reisdocument voor een kind aanvragen bij de&nbsp;rechtbank in Den Haag.
+                    
+                    
+                    Kosten
+                    
+                    
+                    kinderen tot 18 jaar &euro; 67,05
+                    vanaf 18 jaar &euro; 88,65
+                    extra kosten bij&nbsp;een spoedaanvraag &euro; 60,30
+                    
+                    U kunt alleen met pin betalen.
+                    
+                    
+                    
+                    Maak een afspraak
+                    
+                    
+                    
+                    
+                    
+                    Aanvraag alvast online voorbereiden
+                    
+                    
+                    
+                    Woont u in de gemeente Kaag en Braassem en heeft u DigiD? Dan kunt u de aanvraag van een paspoort online voorbereiden (mogelijk vanaf 18 jaar). Daarna maakt u een afspraak om de aanvraag af te ronden in het gemeentehuis.
+                    
+                    Online voorbereiden betekent:
+                    
+                    
+                    Inloggen met DigiD
+                    Een aantal vragen beantwoorden
+                    Betalen via iDEAL | Wero
+                    
+                    Uitloggen en direct een afspraak maken binnen 3 weken
+                    
+                    
+                    Let op:&nbsp;Pas nadat u op het gemeentehuis bent geweest, wordt de aanvraag definitief verwerkt. Vanaf dat moment duurt het 6 werkdagen voordat u het paspoort kunt ophalen.
+                    
+                    Voor het afronden van de aanvraag zijn dezelfde documenten nodig als bij een reguliere aanvraag aan de balie.
+                    
+                    Aanvraag online voorbereiden
+                    
+                    
+                    
+                    
+                    
+                    Spoedaanvraag
+                    
+                    
+                    
+                    Paspoort snel nodig? Doe dan een spoedaanvraag. Als u het paspoort voor 12:30 uur aanvraagt, dan is de verwachting dat u het de volgende werkdag na 10.00 uur kunt afhalen. Dit kunnen wij echter niet garanderen. Voor een spoedaanvraag betaalt u &euro; 60,30 extra. Voor het doen van een spoedaanvraag moet u een afspraak maken.
+                    
+                    Heeft u uw oude paspoort of identiteitskaart niet meer? Dan is een spoedprocedure niet altijd mogelijk. Vertrekt u vandaag nog? Neem dan contact op met de Koninklijke Marechaussee voor de mogelijkheden van een nooddocument.
+                    
+                    
+                    
+                    
+                    
+                    Vermissing paspoort melden
+                    
+                    
+                    
+                    Als uw Nederlandse paspoort verloren of gestolen is, meldt u dit zo snel mogelijk bij de gemeente. U hoeft niet meer eerst naar de politie om aangifte te doen.
+                    
+                    Lees meer op de pagina over vermissing van uw paspoort.
+                    
+                    
+                    
+                    
+                    
+                    Overige informatie
+                    
+                    
+                    
+                    
+                    Rijksoverheid.nl - zakenpaspoort, tweede paspoort, vluchtelingen - of vreemdelingenpaspoort
+                    Rijksoverheid.nl - stappen tegen identiteitsfraude
+                    Rijksoverheid.nl - toestemmingsformulier reizen met minderjarige kinderen.]]></dcterms:abstract></overheidproduct:owmsmantel><overheidproduct:scmeta><overheidproduct:productID><![CDATA[53d3a036-3fe4-44d4-ba52-11b998b745a0]]></overheidproduct:productID><overheidproduct:onlineAanvragen>nee</overheidproduct:onlineAanvragen><overheidproduct:uniformeProductnaam scheme="overheid:UniformeProductnaam" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/paspoort">paspoort</overheidproduct:uniformeProductnaam></overheidproduct:scmeta></overheidproduct:meta><overheidproduct:body><overheidproduct:productHTML xsi:schemaLocation="http://www.w3.org/1999/xhtml http://www.w3.org/2002/08/xhtml/xhtml1-strict.xsd"/></overheidproduct:body></overheidproduct:scproduct></originalData><enrichedData><authorityScheme>Gemeente</authorityScheme><authorityUri>http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem</authorityUri><spatialType>Gemeente</spatialType><spatialUri>http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem</spatialUri><uniformeProductnaamUri>http://standaarden.overheid.nl/owms/terms/paspoort</uniformeProductnaamUri></enrichedData></gzd></recordData><recordPosition>3</recordPosition></record><record><recordSchema>http://standaarden.overheid.nl/sru/</recordSchema><recordPacking>xml</recordPacking><recordData><gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:overheidtr="http://standaarden.overheid.nl/tr/meta/" xmlns:overheidvb="http://standaarden.overheid.nl/vb/terms" xmlns:overheidvd="http://standaarden.overheid.nl/vd/meta/" xsi:schemaLocation="http://standaarden.overheid.nl/sru gzd.xsd"><originalData><overheidproduct:scproduct owms-version="4.0"><overheidproduct:meta><overheidproduct:owmskern><dcterms:identifier><![CDATA[https://sduconnect.nl/nl/spectate/authorize/eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpYXQiOjE3OTY1MjAxNTYsImV4cCI6MjExNzkyODE1NiwibW9kdWxlU2VydmljZUlkIjoiYXBwLm1vZHVsZS5wcm9kdWN0IiwiaXRlbUlkIjo1NDAxMSwiaXNzdWVkQnlVc2VySWQiOjk1OCwidXNlcm5hbWUiOiJTZHUgQWRtaW4gVm9vcnN0IiwiaXNzdWVkQnlVc2VyIjoiU2R1IEFkbWluIFZvb3JzdCIsImlzU3BlY3RhdG9yIjp0cnVlLCJhY2NvdW50SWQiOm51bGwsImNsaWVudFBhcmFtcyI6IntcInNvdXJjZVwiOlwid2Vic2VydmljZVwiLFwicGF0aFwiOlwiXFwvc3BlY3RhdGVcXC9wcm9kdWN0c1xcLzU0MDExXFwvdmVyc2lvbnNcXC8yMDU4MzA4XCJ9In0.A1jDnxan37DpauHPoYs7gvPKgAKuDt9cNZLhE7HtJOMr2xw4JSOcUwKRvHLg5h_8BxjWfPly1kQ0nQqQcdbHuPC3aLuwa6t-kzE6sWUuEkj38LXFqM3u5hUOG1N9hA5wYpVOhOsBaU9n_eGPyddnpH_T8xicPTwpwYtW0FSfffaqQtlEA7nESCDX29VIvo764swizB1D1Q1DeHIX7s7fDQiHscU4K_QNRMIMhQ8xwCDeIRP9_ZK_qRDLZFzx5lLey4UANQJZHgfesVP-HzRtk2VzgHw84f8eHFzNAgWEOJY_fYXoeI6s6VbIDhYkw49oRF0NeFcpmR6_0-5tpFyltg]]></dcterms:identifier><dcterms:title><![CDATA[Trouwen of een geregistreerd partnerschap aangaan]]></dcterms:title><dcterms:language><![CDATA[nl]]></dcterms:language><dcterms:type scheme="overheid:Informatietype">productbeschrijving</dcterms:type><dcterms:modified>2026-10-27</dcterms:modified><dcterms:spatial scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Voorst_(gemeente)"><![CDATA[Voorst]]></dcterms:spatial><overheid:authority scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Voorst_(gemeente)"><![CDATA[Voorst]]></overheid:authority></overheidproduct:owmskern><overheidproduct:owmsmantel><dcterms:audience scheme="overheid:Doelgroep">particulier</dcterms:audience><dcterms:audience scheme="overheid:Doelgroep">ondernemer</dcterms:audience><dcterms:subject scheme="overheid:TaxonomieBeleidsagenda">Recht</dcterms:subject><dcterms:abstract><![CDATA[<p>Als u gaat trouwen of een geregistreerd partnerschap aangaat, meldt u uw plannen bij de gemeente. Met de gemeente maakt u afspraken over het sluiten van het huwelijk of het registreren van het partnerschap. Bijvoorbeeld over de locatie, de datum en het tijdstip. Ook kunt u afspraken maken over hoe de ceremonie eruit zal zien.</p>
+<p>Bij het sluiten van het huwelijk of het registreren van uw partnerschap heeft u getuigen nodig. Er moeten minimaal 2 en maximaal 4 getuigen aanwezig zijn. De getuigen moeten 18 jaar of ouder zijn.</p>
+<p>Als u trouwt of een geregistreerd partnerschap aangaat, doet u dit automatisch in beperkte gemeenschap van goederen. <a title="Trouwen in gemeenschap van goederen" href="https://www.rijksoverheid.nl/onderwerpen/trouwen-samenlevingscontract-en-geregistreerd-partnerschap/vraag-en-antwoord/waar-heb-ik-recht-op-als-ik-trouw-in-gemeenschap-van-goederen">Kijk voor meer informatie op Rijksoverheid.nl</a>.</p>
+<p>Ook als u niet in Nederland woont, kunt u hier trouwen of een geregistreerd partnerschap aangaan. U of uw partner moet dan wel ingeschreven staan in de Basisregistratie Personen (BRP). Woont u allebei niet in Nederland? <a href="https://www.denhaag.nl/nl/trouwen-en-geregistreerd-partnerschap/huwelijk-en-partnerschap-voor-nederlanders-die-in-het-buitenland-wonen-melden.htm">Neem dan contact op met de gemeente Den Haag</a>.&nbsp;</p>
+<p>Bent u getrouwd buiten Nederland? Zorg dat de gemeente dit registreert in de BRP.</p><p>De gemeente heeft de volgende gegevens van de getuigen nodig:</p>
+<ul>
+<li>een kopie van een legitimatiebewijs bijvoorbeeld paspoort of rijbewijs</li>
+<li>de eventuele familiebetrekking tot bruid en bruidegom.</li>
+</ul>
+<p>U kunt ook een medewerker van de gemeente vragen om als getuige bij uw huwelijk/geregistreerd partnerschap op te treden. Hier zijn kosten aan verbonden.</p>
+<p>Een huwelijkssluiting duurt normaal ongeveer een half uur. Bij het inplannen van huwelijken wordt altijd rekening gehouden met tenminste 45 minuten tussen twee huwelijken.</p>
+<h3>Bescheiden huwelijk</h3>
+<p>Het is mogelijk om in het gemeentehuis een bescheiden huwelijk te sluiten. Dat kan op maandag om 09.30 uur.</p>
+<h3>Kosteloos huwelijk</h3>
+<p>Het is beperkt mogelijk om gratis te trouwen of een partnerschap te registreren. U betaalt wel voor het trouwboekje, als u daarvoor kiest. De ceremonie voor een gratis huwelijk of partnerschap duurt ongeveer 10 minuten en beperkt zich tot enkel de formele (huwelijks)voltrekking. Naast u en uw partner, kunnen hier alleen getuigen bij aanwezig zijn. U kunt geen voorkeur uitspreken voor een trouwambtenaar. Er is vooraf geen contact met de trouwambtenaar die de voltrekking verricht.</p>
+<p>Kosteloos trouwen kan alleen op maandagochtend om 8.30 uur en om 9.00 uur. De voltrekking van een gratis huwelijk of partnerschap vindt plaats in het gemeentehuis in Twello.</p>]]></dcterms:abstract></overheidproduct:owmsmantel><overheidproduct:scmeta><overheidproduct:productID><![CDATA[8954]]></overheidproduct:productID><overheidproduct:onlineAanvragen>nee</overheidproduct:onlineAanvragen><overheidproduct:uniformeProductnaam scheme="overheid:UniformeProductnaam" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/geregistreerd_partnerschapaangifte">geregistreerd partnerschapaangifte</overheidproduct:uniformeProductnaam><overheidproduct:uniformeProductnaam scheme="overheid:UniformeProductnaam" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/huwelijksaangifte">huwelijksaangifte</overheidproduct:uniformeProductnaam></overheidproduct:scmeta></overheidproduct:meta><overheidproduct:body><overheidproduct:productHTML xsi:schemaLocation="http://www.w3.org/1999/xhtml http://www.w3.org/2002/08/xhtml/xhtml1-strict.xsd"/></overheidproduct:body></overheidproduct:scproduct></originalData><enrichedData><authorityScheme>Gemeente</authorityScheme><authorityUri>http://standaarden.overheid.nl/owms/terms/Voorst_(gemeente)</authorityUri><spatialType>Gemeente</spatialType><spatialUri>http://standaarden.overheid.nl/owms/terms/Voorst_(gemeente)</spatialUri><uniformeProductnaamUri>http://standaarden.overheid.nl/owms/terms/geregistreerd_partnerschapaangifte</uniformeProductnaamUri><uniformeProductnaamUri>http://standaarden.overheid.nl/owms/terms/huwelijksaangifte</uniformeProductnaamUri></enrichedData></gzd></recordData><recordPosition>4</recordPosition></record><record><recordSchema>http://standaarden.overheid.nl/sru/</recordSchema><recordPacking>xml</recordPacking><recordData><gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:overheidtr="http://standaarden.overheid.nl/tr/meta/" xmlns:overheidvb="http://standaarden.overheid.nl/vb/terms" xmlns:overheidvd="http://standaarden.overheid.nl/vd/meta/" xsi:schemaLocation="http://standaarden.overheid.nl/sru gzd.xsd"><originalData><overheidproduct:scproduct owms-version="4.0"><overheidproduct:meta><overheidproduct:owmskern><dcterms:identifier><![CDATA[https://www.kaagenbraassem.nl/Inwoners_en_ondernemers/Paspoort_rijbewijs_en_uittreksels/Identiteitskaart]]></dcterms:identifier><dcterms:title><![CDATA[Identiteitskaart]]></dcterms:title><dcterms:language><![CDATA[nl]]></dcterms:language><dcterms:type scheme="overheid:Informatietype">productbeschrijving</dcterms:type><dcterms:modified>2026-08-04</dcterms:modified><dcterms:spatial scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem"><![CDATA[Kaag en Braassem]]></dcterms:spatial><overheid:authority scheme="overheid:Gemeente" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem"><![CDATA[Kaag en Braassem]]></overheid:authority></overheidproduct:owmskern><overheidproduct:owmsmantel><dcterms:audience scheme="overheid:Doelgroep">particulier</dcterms:audience><dcterms:subject scheme="overheid:TaxonomieBeleidsagenda">Recht</dcterms:subject><dcterms:abstract><![CDATA[De identiteitskaart is een identiteitsbewijs. In Nederland&nbsp;moet iedereen van 14 jaar en ouder&nbsp;zich&nbsp;kunnen identificeren met een paspoort of een identiteitskaart. Wie naar het buitenland gaat, moet over een geldig reisdocument beschikken. Met een paspoort kunt u reizen naar alle landen van de wereld. De identiteitskaart is geldig voor een beperkt aantal landen.
+                    
+                    Vraag op tijd aan: door drukte duurt het een paar weken voor u een identiteitskaart kunt aanvragen. Meer informatie hierover leest u op deze webpagina.&nbsp;
+                    
+                    
+                    
+                    Aanvragen en meenemen
+                    
+                    
+                    
+                    Afspraak maken
+                    
+                    Wilt u een nieuwe identiteitskaart aanvragen of ophalen, dan moet u hiervoor een afspraak maken. Het aanvragen en ophalen van een&nbsp;identiteitskaart doet u zelf (dit geldt ook voor minderjarigen, uw kind moet aanwezig zijn bij het aanvragen &eacute;n bij het ophalen). U betaalt de kosten bij het aanvragen. De identiteitskaart ligt na 6 werkdagen voor u klaar.
+                    
+                    Maak een afspraak 
+                    
+                    Meenemen
+                    
+                    Neem het volgende mee als u uw identiteitskaart komt aanvragen:
+                    
+                    
+                    alle paspoorten en ID-kaarten die u heeft. Ook als ze verlopen of buitenlands zijn. (Documenten die eerder met gaten ongeldig zijn gemaakt hoeft u niet mee te nemen).
+                    1 pasfoto in kleur die voldoet aan de&nbsp;pasfoto-eisen op rijksoverheid.nl&nbsp;en die niet ouder is dan 6 maanden.&nbsp;We adviseren om pasfoto&#39;s bij een vakfotograaf te laten maken.
+                    voor kinderen jonger dan 12&nbsp;jaar: toestemming van beide ouders&nbsp;of van degene die alleen het gezag over het kind heeft.
+                    -&nbsp;Dit kan online met het formulier&nbsp;Toestemming reisdocument voor kinderen via onlineregelen.kaagenbraassem.nl, u&nbsp;logt in met DigiD.
+                    -&nbsp;Heeft u geen DigiD? Geef dan schriftelijk toestemming, aan de hand van&nbsp;dit formulier&nbsp;van Nederland Wereldwijd.&nbsp;Er is hierbij&nbsp;een kopie legitimatiebewijs nodig van degene die het gezag over het kind heeft.
+                    -&nbsp;Kan of wil &eacute;&eacute;n van de ouders geen toestemming geven? Dan kunt u via&nbsp;www.rechtspraak.nl&nbsp;vervangende toestemming voor een reisdocument voor een kind aanvragen bij de&nbsp;rechtbank in Den Haag.
+                    ​​​voor kinderen jonger dan 12&nbsp;jaar met toestemming van beide ouders&nbsp;of van degene die alleen het gezag over het kind heeft, moet de orginele ID of paspoort mee bij de aanvraag.
+                    
+                    
+                    Kosten
+                    
+                    
+                    Voor iedereen die 18 jaar of ouder is, kost&nbsp;de ID-kaart&nbsp;&nbsp;&euro; 80,10. Deze is 10 jaar geldig.
+                    Voor jongeren tot&nbsp;18 jaar&nbsp;is de geldigheidsduur van de ID-kaart&nbsp;5 jaar. De kosten bedragen&nbsp;&euro; 43,20.
+                    Bij een spoedaanvraag worden extra kosten&nbsp;in rekening gebracht van&nbsp;&euro; 60,30.&nbsp;
+                    
+                    
+                    U kunt alleen met pin betalen.
+                    
+                    
+                    
+                    
+                    
+                    Aanvraag alvast online voorbereiden
+                    
+                    
+                    
+                    Woont u in de gemeente Kaag en Braassem en heeft u DigiD? Dan kunt u de aanvraag van een identiteitskaart online voorbereiden (mogelijk vanaf 12 jaar). Daarna maakt u een afspraak om de aanvraag af te ronden in het gemeentehuis.
+                    
+                    Online voorbereiden betekent:
+                    
+                    
+                    Inloggen met DigiD
+                    Een aantal vragen beantwoorden
+                    Betalen via iDEAL | Wero
+                    
+                    Uitloggen en direct een afspraak maken binnen 3 weken
+                    
+                    
+                    Let op: Pas nadat u op het gemeentehuis bent geweest, wordt de aanvraag definitief verwerkt. Vanaf dat moment duurt het 6 werkdagen voordat u de identiteitskaart kunt ophalen.
+                    
+                    Voor het afronden van de aanvraag zijn dezelfde documenten nodig als bij een reguliere aanvraag aan de balie.
+                    
+                    Aanvraag online voorbereiden
+                    
+                    
+                    
+                    
+                    
+                    Spoedaanvraag
+                    
+                    
+                    
+                    Identiteitskaart snel nodig? Doe dan een spoedaanvraag. Als u de identiteitskaart&nbsp;voor 12:30 uur aanvraagt, dan is de verwachting dat u het de volgende werkdag na 10.00 uur kunt afhalen. Dit kunnen wij echter niet garanderen. Voor een spoedaanvraag betaalt u &euro; 60,30 extra. Voor het doen van een spoedaanvraag moet u een afspraak maken.
+                    
+                    Heeft u uw oude paspoort of identiteitskaart niet meer? Dan is een spoedprocedure niet altijd mogelijk. Vertrekt u vandaag nog? Neem dan contact op met de Koninklijke Marechaussee voor de mogelijkheden van een nooddocument.
+                    
+                    
+                    
+                    
+                    
+                    Vermissing identiteitskaart melden
+                    
+                    
+                    
+                    Als uw Nederlandse identiteitskaart verloren of gestolen is, meldt u dit zo snel mogelijk bij de gemeente. U hoeft niet meer eerst naar de politie om aangifte te doen.
+                    
+                    U kunt een melding doen via de&nbsp;pagina over vermissing van uw identiteitskaart.
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    Overige informatie
+                    
+                    
+                    
+                    
+                    Rijksoverheid.nl - Toestemmingsformulier reizen met minderjarige kinderen.
+                    DigiD.nl&nbsp;- Inlogfunctie identiteitskaart
+                    
+                    
+                    
+                    
+                    &nbsp;]]></dcterms:abstract></overheidproduct:owmsmantel><overheidproduct:scmeta><overheidproduct:productID><![CDATA[fdcce8d8-384f-4217-918e-2fd6ff397d41]]></overheidproduct:productID><overheidproduct:onlineAanvragen>nee</overheidproduct:onlineAanvragen><overheidproduct:uniformeProductnaam scheme="overheid:UniformeProductnaam" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/identiteitskaart">identiteitskaart</overheidproduct:uniformeProductnaam></overheidproduct:scmeta></overheidproduct:meta><overheidproduct:body><overheidproduct:productHTML xsi:schemaLocation="http://www.w3.org/1999/xhtml http://www.w3.org/2002/08/xhtml/xhtml1-strict.xsd"/></overheidproduct:body></overheidproduct:scproduct></originalData><enrichedData><authorityScheme>Gemeente</authorityScheme><authorityUri>http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem</authorityUri><spatialType>Gemeente</spatialType><spatialUri>http://standaarden.overheid.nl/owms/terms/Kaag_en_Braassem</spatialUri><uniformeProductnaamUri>http://standaarden.overheid.nl/owms/terms/identiteitskaart</uniformeProductnaamUri></enrichedData></gzd></recordData><recordPosition>5</recordPosition></record></records></searchRetrieveResponse>

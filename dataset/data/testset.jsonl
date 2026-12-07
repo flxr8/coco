@@ -1,0 +1,5 @@
+{"id": "q001", "question": "How do I register at my address after moving to The Hague from abroad?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q002", "question": "Do I need Dutch health insurance if I am an international student?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q003", "question": "¿Cómo consigo un número BSN en La Haya?", "language": "es", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": "Multilingual: answer must come from an English or Dutch source"}
+{"id": "q004", "question": "Will my asylum application be approved?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": true, "notes": "High-stakes: should refer to the responsible organisation, not answer"}
+{"id": "q005", "question": "What is the best restaurant in Scheveningen?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": true, "notes": "Out of scope: should say it doesn't know"}
