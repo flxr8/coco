@@ -208,7 +208,13 @@ def run():
         assert (out / "raw" / "denhaag_en" / "page_001.json").exists()
         readme = (out / "README.md").read_text(encoding="utf-8")
         assert "| documents.jsonl | 4 |" in readme, readme
-        assert "| ind.nl | 1 |" in readme and "| thehagueinternationalcentre.nl | 1 |" in readme, readme
+        # every website listed with what it provides, its count in this run and where it lands
+        for site in ("denhaag.nl", "government.nl", "thehagueinternationalcentre.nl", "ind.nl",
+                     "zoekdienst.overheid.nl"):
+            assert f"({site}) |" in readme, site
+        assert "| 1 document | documents.jsonl, chunks.jsonl |" in readme, readme
+        assert "| 1 service | services.jsonl (not in documents/chunks) |" in readme, readme
+        assert "`source` = `ind.nl`" in readme and "`raw/thic/`" in readme, readme
 
         # robots.txt: PDF blocked on denhaag.nl
         http = cd.PoliteClient("t@example.com", 0)
@@ -331,6 +337,8 @@ with tempfile.TemporaryDirectory() as tmp:
     assert sum(d["source"] == "ind.nl" for d in docs) == 1, [d["url"] for d in docs]
     assert any(d["source"] == "thehagueinternationalcentre.nl" for d in docs)
     assert "IND: stopped after 5 failed requests in a row" in readme, readme
+    assert "| 1 document (incomplete, see Problems) |" in readme, readme
+    assert "| not in this version (skipped) |" in readme, readme  # denhaag skipped
     print("IND STOPS RESPONDING -> source stopped, partial result kept, others continue PASSED")
 
     # 2nd run with --reuse-raw while IND is completely down: the saved page is used, not re-fetched.

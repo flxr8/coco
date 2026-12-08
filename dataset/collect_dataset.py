@@ -767,52 +767,146 @@ TESTSET_TEMPLATE = [
 ]
 
 
+# One entry per website: what it is, what it contributes and where its data lands.
+# Used to write data/README.md, so the description always matches the run.
+SOURCES = [
+    {
+        "skip": "denhaag", "name": "Municipality of The Hague", "site": "denhaag.nl",
+        "source": "denhaag.nl", "id": "`denhaag-<lang>-...`", "file": "documents.jsonl, chunks.jsonl",
+        "raw": "`raw/denhaag_<lang>/` (API) or `raw/denhaag_<lang>_html/` (pages)", "language": "en (nl with --include-nl)",
+        "info": "Official municipal information: registering at an address, BSN, appointments, "
+                "documents to bring, parking, waste, local services and rules in The Hague.",
+        "method": "WordPress REST API `/{lang}/wp-json/wp/v2/pages`; falls back to the page sitemap. "
+                  "Text only, no images or PDFs.",
+        "note": "Blocks automated access (HTTP 403). Waiting for permission from the municipality.",
+    },
+    {
+        "skip": "government", "name": "Government of the Netherlands", "site": "government.nl",
+        "source": "government.nl", "id": "`govnl-...`", "file": "documents.jsonl, chunks.jsonl",
+        "raw": "`raw/govnl/`", "language": "en",
+        "info": "National rules that apply everywhere in the Netherlands: residence and work permits, "
+                "health insurance, taxes and allowances, education and student finance, housing, "
+                "driving licences. Includes the government's Q&A pages.",
+        "method": "Sitemap; only /themes/, Q&A and FAQ pages whose URL contains a newcomer keyword "
+                  "(`GOV_PATH_PREFIXES`, `GOV_KEYWORDS`). Q&A pages first.",
+        "note": "",
+    },
+    {
+        "skip": "thic", "name": "The Hague International Centre", "site": "thehagueinternationalcentre.nl",
+        "source": "thehagueinternationalcentre.nl", "id": "`thic-...`", "file": "documents.jsonl, chunks.jsonl",
+        "raw": "`raw/thic/`", "language": "en",
+        "info": "Practical local guides for internationals in The Hague region: municipal registration, "
+                "finding a GP, schools and childcare, housing, banking, the 30% ruling, learning Dutch, "
+                "checklists per newcomer type (highly skilled migrant, student, family migrant, EU worker, "
+                "status holder).",
+        "method": "Sitemap; English pages only, without news, events and business/investor pages "
+                  "(`THIC_SKIP_*`).",
+        "note": "",
+    },
+    {
+        "skip": "ind", "name": "Immigration and Naturalisation Service (IND)", "site": "ind.nl",
+        "source": "ind.nl", "id": "`ind-...`", "file": "documents.jsonl, chunks.jsonl",
+        "raw": "`raw/ind/`", "language": "en",
+        "info": "Detailed immigration rules: every residence permit type with its requirements, "
+                "application steps, fees, decision periods, extending or changing a permit, "
+                "permanent residence and Dutch citizenship.",
+        "method": "Sitemap `/en/sitemap.xml`; without the organisation section, news, jobs, portals and "
+                  "questionnaires (`IND_SKIP_*`).",
+        "note": "Stopped responding during collection (likely rate limiting); retry with "
+                "`--reuse-raw --delay 3`.",
+    },
+    {
+        "skip": "services", "name": "Samenwerkende Catalogi (national service catalogue)",
+        "site": "zoekdienst.overheid.nl", "source": "samenwerkende-catalogi", "id": "`sc-<productID>`",
+        "file": "services.jsonl (not in documents/chunks)", "raw": "`raw/samenwerkende_catalogi/`",
+        "language": "nl",
+        "info": "Index of the services the municipality of The Hague offers (e.g. first registration from "
+                "abroad, BSN proof, reporting a birth or marriage, parking permits): title, short summary, "
+                "link to the service page, whether it can be requested online. Not the full page text.",
+        "method": "Open SRU search API (CC-0), searched per keyword (`SC_KEYWORDS`), Den Haag only.",
+        "note": "",
+    },
+]
+
+
 def write_readme(path: Path, collected: str, counts: dict[str, int], args,
                  problems: list[str] | None = None,
                  per_source: dict[str, int] | None = None) -> None:
+    problems = problems or []
+    per_source = per_source or {}
+
+    def status(src: dict) -> str:
+        if src["skip"] in args.skip:
+            return "not in this version (skipped)"
+        n = counts.get("services.jsonl", 0) if src["skip"] == "services" else per_source.get(src["source"], 0)
+        unit = ("service" if src["skip"] == "services" else "document") + ("" if n == 1 else "s")
+        trouble = any(src["site"] in p or src["name"].split(" (")[0] in p or
+                      (src["skip"] == "ind" and p.startswith("IND")) for p in problems)
+        return f"{n} {unit}" + (" (incomplete, see Problems)" if trouble else "")
+
+    overview = [
+        "| Website | Information it provides | In this version | Lands in |",
+        "| --- | --- | --- | --- |",
+        *[f"| {s['name']} ({s['site']}) | {s['info']} | {status(s)} | {s['file']} |" for s in SOURCES],
+    ]
+    details: list[str] = []
+    for s in SOURCES:
+        details += [
+            f"### {s['name']} - {s['site']}",
+            "",
+            f"- Status: {status(s)}",
+            f"- Information: {s['info']}",
+            f"- Language: {s['language']}",
+            f"- How it is collected: {s['method']}",
+            f"- Lands in: {s['file']}; `source` = `{s['source']}`; ids {s['id']}; original responses in {s['raw']}",
+            *([f"- Note: {s['note']}"] if s["note"] else []),
+            "",
+        ]
     problem_lines = (["## Problems during collection", "", *[f"- {p}" for p in problems], ""]
                      if problems else [])
     lines = [
         "# COCO provisional dataset",
         "",
         f"- Collected: {collected}",
-        f"- Script: collect_dataset.py (denhaag languages: {', '.join(args.langs)}; "
-        f"max pages: government.nl {args.max_gov_pages}, International Centre {args.max_thic_pages}, "
-        f"IND {args.max_ind_pages}; skipped: {', '.join(args.skip) or 'none'})",
         "- Status: FROZEN for the proof-of-concept comparison. Do not edit; re-collect as a new version.",
+        f"- Settings: max pages government.nl {args.max_gov_pages}, International Centre "
+        f"{args.max_thic_pages}, IND {args.max_ind_pages}; skipped: {', '.join(args.skip) or 'none'}",
         "",
-        "## Counts",
+        "## Sources at a glance",
         "",
-        "| File | Rows |",
-        "| --- | --- |",
-        *[f"| {name} | {n} |" for name, n in counts.items()],
+        *overview,
         "",
-        *(["Documents per source:", "", "| Source | Documents |", "| --- | --- |",
-           *[f"| {src} | {n} |" for src, n in per_source.items()], ""] if per_source else []),
+        "To filter by website, use the `source` field (values listed per source below).",
+        "",
         *problem_lines,
-        "## Sources",
+        "## Files",
         "",
-        "- denhaag.nl - public WordPress REST API, or its sitemap if the API is refused "
-        "(text only, no images). Permission requested from the municipality.",
-        "- government.nl - pages from the sitemap under /themes/, Q&A and FAQ sections, filtered on newcomer keywords (see GOV_PATH_PREFIXES / GOV_KEYWORDS in the script).",
-        "- thehagueinternationalcentre.nl - English pages from the sitemap; news, events and "
-        "business/investor pages skipped (see THIC_SKIP_* in the script).",
-        "- ind.nl - English pages from /en/sitemap.xml; organisation, news, jobs, portals and "
-        "questionnaires skipped (see IND_SKIP_* in the script).",
-        "- Samenwerkende Catalogi - open SRU API (CC-0), Den Haag services only. Index, not full text.",
+        "| File | Rows | What it contains |",
+        "| --- | --- | --- |",
+        f"| documents.jsonl | {counts.get('documents.jsonl', 0)} | One cleaned web page per line (full text, "
+        "headings as `## `). All websites except Samenwerkende Catalogi. **The main dataset.** |",
+        f"| chunks.jsonl | {counts.get('chunks.jsonl', 0)} | The same pages split into retrieval-sized pieces "
+        "(on headings, max ~1500 chars). Each piece starts with page title and section. No extra information. |",
+        f"| services.jsonl | {counts.get('services.jsonl', 0)} | Den Haag service catalogue entries from "
+        "Samenwerkende Catalogi (Dutch, short summaries and links). |",
+        "| testset.jsonl | - | Shared test questions, filled in by hand. Never overwritten by the script. |",
+        "| raw/ | - | Original downloaded HTML/JSON/XML, one folder per website. Not needed for reading. |",
         "",
+        "## Sources in detail",
+        "",
+        *details,
         "## Fields",
         "",
-        "documents.jsonl: id, source, url, title, language, modified (source date), collected, text",
+        "documents.jsonl: id, source, url, title, language, modified (date the website gives for the page), "
+        "collected (date we downloaded it), text",
         "",
-        "chunks.jsonl: id, doc_id, position, source, url, title, section, language, modified, text "
-        "(text starts with the page title and section heading)",
+        "chunks.jsonl: id (`<doc id>#<n>`), doc_id, position, source, url, title, section, language, modified, "
+        "text (starts with the page title and section heading)",
         "",
         "services.jsonl: id, source, url, title, language, modified, authority, audience, abstract, "
         "online_request, upl_name, upl_uri, collected",
         "",
-        "testset.jsonl: id, question, language, expected_answer, source_urls, should_refuse, notes "
-        "(fill expected_answer and source_urls by hand from the documents)",
+        "testset.jsonl: id, question, language, expected_answer, source_urls, should_refuse, notes",
         "",
     ]
     path.write_text("\n".join(lines), encoding="utf-8")
