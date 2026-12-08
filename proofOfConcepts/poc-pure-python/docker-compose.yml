@@ -1,0 +1,15 @@
+# PostgreSQL with the pgvector extension. Start: docker compose up -d
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: coco
+      POSTGRES_PASSWORD: coco      # local development only
+      POSTGRES_DB: coco
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data   # data survives container restarts
+
+volumes:
+  pgdata:

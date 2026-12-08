@@ -1,0 +1,10 @@
+# secrets: never commit
+.env
+
+# request logs may contain user questions
+logs/
+
+# local database files and Python clutter
+pgdata/
+__pycache__/
+.venv/

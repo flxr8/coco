@@ -1,0 +1,5 @@
+python-dotenv
+psycopg[binary]
+pgvector
+sentence-transformers
+openai
