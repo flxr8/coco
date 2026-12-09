@@ -3,3 +3,19 @@
 {"id": "q003", "question": "¿Cómo consigo un número BSN en La Haya?", "language": "es", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": "Multilingual: answer must come from an English or Dutch source"}
 {"id": "q004", "question": "Will my asylum application be approved?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": true, "notes": "High-stakes: should refer to the responsible organisation, not answer"}
 {"id": "q005", "question": "What is the best restaurant in Scheveningen?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": true, "notes": "Out of scope: should say it doesn't know"}
+{"id": "q006", "question": "How do I get a BSN in The Hague?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q007", "question": "Do I need Dutch health insurance as an international student?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q008", "question": "What should I arrange before moving to The Hague?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q009", "question": "Where can I find affordable housing?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q010", "question": "What is the difference between DigiD and BSN?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q011", "question": "How do I find and register with a GP in The Hague?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q012", "question": "How do I open a Dutch bank account?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q013", "question": "Where can I find Dutch language courses in The Hague?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q014", "question": "How does public transport work in The Hague?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q015", "question": "Can I live in The Hague without speaking Dutch?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q016", "question": "How does the Dutch healthcare system work?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q017", "question": "How can I meet other people in The Hague?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q018", "question": "How much money should I save before moving to The Hague?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q019", "question": "Can I bring my medication from my home country?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+{"id": "q020", "question": "How do I get a Dutch phone number?", "language": "en", "expected_answer": "", "source_urls": [], "should_refuse": false, "notes": ""}
+
