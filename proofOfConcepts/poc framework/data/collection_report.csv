@@ -1,0 +1,17 @@
+title,category,url,status
+The Hague Moving and Immigration,registration,https://www.denhaag.nl/en/moving-and-immigration/,success
+International Student Registration,registration,https://www.denhaag.nl/en/moving-and-immigration/registration-procedures-for-international-students/,success
+Government Moving Guide,registration,https://www.government.nl/themes/migration-and-travel/immigration-to-the-netherlands/question-and-answer/what-do-i-need-to-arrange-if-im-moving-to-the-netherlands,success
+Government BSN Guide,registration,https://www.government.nl/themes/government-and-democracy/personal-data/citizen-service-number-bsn,success
+IND Residence Permits,registration,https://ind.nl/en/residence-permits,insufficient_content
+The Hague Housing,housing,https://www.denhaag.nl/en/housing/,success
+Fair Rent Team,housing,https://www.denhaag.nl/en/housing/ask-for-advice-from-the-fair-rent-team/,insufficient_content
+THIC Renting Guide,housing,https://www.thehagueinternationalcentre.nl/index.php/relocating/housing/renting-a-house-or-apartment,success
+Government Health Insurance,healthcare,https://www.government.nl/themes/family-health-and-care/health-insurance/standard-health-insurance/taking-out-compulsory-health-insurance,success
+Government Health Insurance for Newcomers,healthcare,https://www.government.nl/themes/migration-and-travel/immigration-to-the-netherlands/question-and-answer/health-insurance/when-do-i-need-to-take-out-health-insurance-if-i-come-to-live-in-the-netherlands,success
+Work in South Holland,employment,https://www.workinsouthholland.nl,success
+IND Work Permits,employment,https://ind.nl/en/residence-permits/work,insufficient_content
+The Hague Education and Studying,education,https://www.denhaag.nl/en/education-and-studying/,success
+THIC Newcomer Events,social,https://www.thehagueinternationalcentre.nl/our-events,request_error: 403 Client Error: Forbidden for url: https://www.thehagueinternationalcentre.nl/our-events
+First BRP Registration - Residence Permit,registration,https://www.denhaag.nl/en/moving-and-immigration/1st-brp-registration-when-coming-from-abroad-with-residence-permit-you-do-not-have-a-bsn/,insufficient_content
+First BRP Registration - EU EEA Swiss,registration,https://www.denhaag.nl/en/moving-and-immigration/1st-brp-registration-for-eu-eea-and-swiss-nationals-coming-from-abroad-you-do-not-have-a-bsn/,insufficient_content
