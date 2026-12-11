@@ -1,0 +1,5 @@
+== hybrid (0 questions, 1 errors)
+   correct refusal:      n/a (no expected URLs in test set)   (by threshold 0, by model 0, no valid sources 0)
+   right chunk retrieved: n/a (no expected URLs in test set)
+   right source cited:    n/a (no expected URLs in test set)
+   no successful questions

@@ -1,0 +1,12 @@
+== vector (20 questions, 0 errors)
+   correct refusal:      17/20   (by threshold 3, by model 1)
+   right chunk retrieved: n/a (no expected URLs in test set)
+   right source cited:    n/a (no expected URLs in test set)
+   total time per question: mean 1.6 s
+   AI model time: mean 1.0 s, min 0.3 s, max 3.5 s
+== hybrid (20 questions, 0 errors)
+   correct refusal:      15/20   (by threshold 3, by model 1)
+   right chunk retrieved: n/a (no expected URLs in test set)
+   right source cited:    n/a (no expected URLs in test set)
+   total time per question: mean 1.2 s
+   AI model time: mean 0.9 s, min 0.4 s, max 2.7 s

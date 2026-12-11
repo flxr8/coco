@@ -41,7 +41,7 @@ class Settings:
 
     # retrieval
     top_k: int = int(os.getenv("TOP_K", "6"))
-    min_score: float = float(os.getenv("MIN_SCORE", "0.6"))  # below this: refuse without calling the AI model
+    min_score: float = float(os.getenv("MIN_SCORE", "0.55"))  # below this: refuse without calling the AI model
     hybrid: bool = _bool("HYBRID", "false")
     rrf_k: int = int(os.getenv("RRF_K", "60"))
 

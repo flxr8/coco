@@ -1,0 +1,12 @@
+== vector (5 questions, 15 errors)
+   correct refusal:      3/5   (by threshold 3, by model 0)
+   right chunk retrieved: n/a (no expected URLs in test set)
+   right source cited:    n/a (no expected URLs in test set)
+   total time per question: mean 5.9 s
+   AI model time: mean 14.2 s, min 11.1 s, max 17.4 s
+== hybrid (6 questions, 14 errors)
+   correct refusal:      4/6   (by threshold 3, by model 1)
+   right chunk retrieved: n/a (no expected URLs in test set)
+   right source cited:    n/a (no expected URLs in test set)
+   total time per question: mean 17.8 s
+   AI model time: mean 35.2 s, min 11.7 s, max 53.9 s

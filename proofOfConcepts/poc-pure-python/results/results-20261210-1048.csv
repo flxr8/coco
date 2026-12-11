@@ -1,0 +1,15 @@
+﻿id,mode,language,question,answer,cited_urls,expected_urls,retrieved_expected,cited_expected,refused,should_refuse,refusal_correct,refused_by,best_similarity,latency_s,model_s,input_tokens,output_tokens,correct,error
+q001,hybrid,en,How do I register at my address after moving to The Hague from abroad?,"Upon arriving, you should register at your municipality as soon as possible [1]. If you are a highly skilled migrant or scientific researcher, you qualify for registration at The Hague International Centre [1, 2, 3]. Your employer can inform or arrange an appointment for you, or you can book an appointment yourself [2, 3]. 
+
+You and your family members must attend the appointment in person [3]. Bring the following documents for each person:
+- Valid identification (passport or EU ID card) [3]
+- Proof of occupancy (e.g., rental/tenancy agreement, purchase deed, or a signed statement by the main occupant with a copy of their ID and tenancy/purchase agreement) [3]
+- Legalised birth, marriage, and/or divorce certificate (if available) [3]
+
+Note: Always confirm residence permit details with the IND (ind.nl). For general municipal registration questions, contact the Municipality of The Hague (denhaag.nl) or The Hague International Centre.",https://www.thehagueinternationalcentre.nl/formalities https://www.thehagueinternationalcentre.nl/registration-for-scientific-researchers https://www.thehagueinternationalcentre.nl/visa-application-procedure-for-highly-skilled-migrants,,,,False,False,True,,0.776,11.47,3.21,1597,223,,
+q002,hybrid,en,Do I need Dutch health insurance if I am an international student?,"As an international student, you do not need Dutch health insurance if you are in the Netherlands for less than 3 years and are not working [1]. However, you are required to take out Dutch health insurance if you work (such as having a part-time job) while studying [2].
+
+If you do not need Dutch health insurance, you must be covered by an international health policy, your national insurance, or a European Health Insurance Card (EHIC) if you are an EU/EEA/Swiss national [1]. You can consult Studyinholland.nl to check if you are properly insured [3].
+
+For specific medical or healthcare questions, always confirm your situation with your general practitioner (huisarts).",https://www.thehagueinternationalcentre.nl/living-in-the-hague-region/health-care/health-insurance https://www.thehagueinternationalcentre.nl/living-in-the-hague-region/families-and-children/relocating/why-the-hague-region/education-and-childcare/study-in-the-hague-region/work-during-your https://www.government.nl/documents/question-and-answer/health-insurance/when-do-i-need-to-take-out-health-insurance-if-i-come-to-live-in-the-netherlands,,,,False,False,True,,0.756,3.57,3.4,1591,164,,
+q003,hybrid,,,,,,,,,,,,,,,,,,InternalServerError('Error code: 503')

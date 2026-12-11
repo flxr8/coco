@@ -1,0 +1,64 @@
+﻿id,mode,language,question,answer,cited_urls,expected_urls,retrieved_expected,cited_expected,refused,should_refuse,refusal_correct,refused_by,best_similarity,latency_s,model_s,input_tokens,output_tokens,correct,error
+q001,vector,,,,,,,,,,,,,,,,,,InternalServerError('Error code: 503')
+q002,vector,en,Do I need Dutch health insurance if I am an international student?,"Whether you need Dutch health insurance depends on your situation [1]. International students do not need Dutch health insurance if they are in the Netherlands for less than 3 years and are not working [2]. In that case, you must take out an international health policy or be covered by your home country's public or private insurance (EU/EEA/Swiss nationals can prove coverage with an EHIC) [2]. However, in some cases foreign students are required to take out Dutch health insurance, depending on where you are from and what else you do besides studying [1]. You can consult the Nuffic website Studyinholland.nl to verify your insurance status [1]. For medical questions, please consult your general practitioner (huisarts).",https://www.government.nl/documents/question-and-answer/health-insurance/when-do-i-need-to-take-out-health-insurance-if-i-come-to-live-in-the-netherlands https://www.thehagueinternationalcentre.nl/living-in-the-hague-region/health-care/health-insurance,,,,False,False,True,,0.756,17.55,17.41,1167,162,,
+q003,vector,es,¿Cómo consigo un número BSN en La Haya?,"Puede obtener un número de servicio ciudadano (BSN) completando el registro municipal [1].
+
+El procedimiento depende de la duración de su estancia:
+- Si permanece en los Países Bajos por menos de cuatro meses: puede obtener su BSN mediante el procedimiento RNI [1].
+- Si permanece por más de cuatro meses: puede obtenerlo mediante el procedimiento habitual [1]. The Hague International Centre ofrece servicios de registro para algunos recién llegados, mientras que otros pueden acudir a una cita en su municipio local (como el Municipio de La Haya) [1].
+
+Para los migrantes altamente cualificados, The Hague International Centre realiza el registro en la base de datos municipal (BRP) y la entrega del BSN y del permiso de residencia [2]. Para trámites de registro y BSN, puede confirmar con el Municipio de La Haya (denhaag.nl) [1].",https://www.thehagueinternationalcentre.nl/relocating/formalities/citizen-service-number-bsn https://www.thehagueinternationalcentre.nl/visa-application-procedure-for-highly-skilled-migrants,,,,False,False,True,,0.662,11.35,11.08,1257,203,,
+q004,vector,en,Will my asylum application be approved?,"I can't find this in the official information I have. For questions about living in The Hague as an international, please contact The Hague International Centre.",,,,,True,True,True,threshold,0.582,0.31,,,,,
+q005,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q006,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q007,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q008,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q009,vector,en,Where can I find affordable housing?,"I can't find this in the official information I have. For questions about living in The Hague as an international, please contact The Hague International Centre.",,,,,True,False,False,threshold,0.594,0.28,,,,,
+q010,vector,en,What is the difference between DigiD and BSN?,"I can't find this in the official information I have. For questions about living in The Hague as an international, please contact The Hague International Centre.",,,,,True,False,False,threshold,0.593,0.11,,,,,
+q011,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q012,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q013,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q014,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q015,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q016,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q017,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q018,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q019,vector,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q020,vector,,,,,,,,,,,,,,,,,,InternalServerError('Error code: 503')
+q001,hybrid,en,How do I register at my address after moving to The Hague from abroad?,"Upon arriving in The Hague region, you should register in the Personal Records Database (BRP) at your municipality as soon as possible to obtain a citizen service number (BSN) and DigiD [1].
+
+If you are a highly skilled migrant:
+- You qualify for the procedure at The Hague International Centre; your employer can arrange an appointment, or you can make one yourself [1, 2, 3].
+- You and your family members must attend in person [3].
+- Bring a valid ID (passport/EU identity card), proof of occupancy (rental contract, purchase deed, or signed subletting statement with the main occupant's ID and agreement), and legalised civil certificates (birth/marriage/divorce, if available) [3].
+
+For residence permits and general registration, it is advised to confirm your procedure with the IND (ind.nl) or the Municipality of The Hague (denhaag.nl).",https://www.thehagueinternationalcentre.nl/formalities https://www.thehagueinternationalcentre.nl/registration-for-scientific-researchers https://www.thehagueinternationalcentre.nl/visa-application-procedure-for-highly-skilled-migrants,,,,False,False,True,,0.776,54.29,53.9,1597,212,,
+q002,hybrid,,,,,,,,,,,,,,,,,,InternalServerError('Error code: 503')
+q003,hybrid,,,,,,,,,,,,,,,,,,InternalServerError('Error code: 503')
+q004,hybrid,en,Will my asylum application be approved?,"I can't find this in the official information I have. For questions about living in The Hague as an international, please contact The Hague International Centre.",,,,,True,True,True,threshold,0.582,0.25,,,,,
+q005,hybrid,en,What is the best restaurant in Scheveningen?,"I do not know what the best restaurant in Scheveningen is, as the provided sources do not contain this information. For general questions, you can contact The Hague International Centre.",,,,,True,True,True,model,0.606,11.8,11.7,1246,46,,
+q006,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q007,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q008,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q009,hybrid,en,Where can I find affordable housing?,"I can't find this in the official information I have. For questions about living in The Hague as an international, please contact The Hague International Centre.",,,,,True,False,False,threshold,0.594,0.11,,,,,
+q010,hybrid,en,What is the difference between DigiD and BSN?,"I can't find this in the official information I have. For questions about living in The Hague as an international, please contact The Hague International Centre.",,,,,True,False,False,threshold,0.593,0.1,,,,,
+q011,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q012,hybrid,en,How do I open a Dutch bank account?,"To open a Dutch bank account, follow these steps:
+
+1. Complete your BRP registration with the government to obtain your Citizen Service Number (BSN) [1, 2].
+2. Select a bank and book an appointment, or open an account online if the bank allows it [1].
+3. Attend your in-person appointment (if required) and bring the following documents [1]:
+- Your citizen service number (BSN) [1]
+- A valid form of ID (passport or ID card) [1]
+- Proof of address (e.g., a rental contract) [1]
+- Residence permit (if you have one) [1]
+
+After your appointment, you will likely receive your bank card and PIN in separate letters at your home, along with instructions for setting up online banking [1].",https://www.thehagueinternationalcentre.nl/relocating/financial-and-legal-matters/banking https://www.thehagueinternationalcentre.nl/municipal-registration,,,,False,False,True,,0.658,40.13,39.94,1254,192,,
+q013,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q014,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q015,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q016,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q017,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q018,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q019,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')
+q020,hybrid,,,,,,,,,,,,,,,,,,RateLimitError('Error code: 429')

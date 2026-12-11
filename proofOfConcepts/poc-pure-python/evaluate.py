@@ -2,6 +2,7 @@
 
 python evaluate.py                 both modes
 python evaluate.py --mode hybrid   one mode
+python evaluate.py --mode hybrid --ids q003 q011   only these questions (e.g. to redo failed ones)
 
 Writes results/results-<time>.csv (one row per question and mode, with an empty `correct` column for
 manual review) and prints a summary per mode. Every answer is also logged like an ask.py request.
@@ -10,6 +11,7 @@ import argparse
 import csv
 import json
 import statistics
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -60,7 +62,8 @@ def summarise(mode: str, rows: list[dict]) -> str:
     lines = [
         f"== {mode} ({len(ok)} questions, {len(rows) - len(ok)} errors)",
         f"   correct refusal:      {rate(ok, 'refusal_correct')}   "
-        f"(by threshold {sum(r['refused_by'] == 'threshold' for r in ok)}, by model {sum(r['refused_by'] == 'model' for r in ok)})",
+        f"(by threshold {sum(r['refused_by'] == 'threshold' for r in ok)}, by model {sum(r['refused_by'] == 'model' for r in ok)}, "
+        f"no valid sources {sum(r['refused_by'] == 'no valid sources' for r in ok)})",
         f"   right chunk retrieved: {rate(answered, 'retrieved_expected')}",
         f"   right source cited:    {rate(answered, 'cited_expected')}",
         f"   total time per question: mean {statistics.mean(r['latency_s'] for r in ok):.1f} s"
@@ -75,21 +78,42 @@ def summarise(mode: str, rows: list[dict]) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", choices=["vector", "hybrid", "both"], default="both")
+    parser.add_argument("--ids", nargs="+", help="only these question ids")
+    parser.add_argument("--max-errors", type=int, default=1,
+                        help="stop after this many errors in a row (failed calls can count towards a daily quota)")
+    parser.add_argument("--pause", type=float, default=15,
+                        help="minimum seconds between AI model calls (free tiers also limit calls per minute)")
     args = parser.parse_args()
     modes = [False, True] if args.mode == "both" else [args.mode == "hybrid"]
 
     with open(settings.testset_path, encoding="utf-8") as f:
         cases = [json.loads(line) for line in f if line.strip()]
+    if args.ids:
+        cases = [c for c in cases if c["id"] in args.ids]
     print(f"{len(cases)} test questions, model {settings.llm_model}, top_k {settings.top_k}, "
           f"threshold {settings.min_score}")
 
     rows = []
+    errors_in_a_row = 0
     for hybrid in modes:
         for n, case in enumerate(cases, 1):
+            if errors_in_a_row >= args.max_errors:
+                break
+            start = time.perf_counter()
             row = evaluate_one(case, hybrid)
             rows.append(row)
+            errors_in_a_row = errors_in_a_row + 1 if row["error"] else 0
             status = row["error"] or (f"refused by {row['refused_by']}" if row["refused"] else "answered")
-            print(f"[{'hybrid' if hybrid else 'vector'} {n}/{len(cases)}] {case['id']}: {status}")
+            print(f"[{'hybrid' if hybrid else 'vector'} {n}/{len(cases)}] {case['id']}: {status}", flush=True)
+            called_model = row["error"] or row["refused_by"] != "threshold"
+            if called_model and n < len(cases):
+                time.sleep(max(0, args.pause - (time.perf_counter() - start)))
+    if errors_in_a_row >= args.max_errors:
+        print(f"Stopped after {args.max_errors} error(s) in a row.")
+    failed = [r["id"] for r in rows if r["error"]]
+    missing = [c["id"] for c in cases if c["id"] not in {r["id"] for r in rows}]
+    if failed or missing:
+        print("Redo later with: --ids " + " ".join(dict.fromkeys(failed + missing)))
 
     RESULTS_DIR.mkdir(exist_ok=True)
     path = RESULTS_DIR / f"results-{datetime.now():%Y%m%d-%H%M}.csv"

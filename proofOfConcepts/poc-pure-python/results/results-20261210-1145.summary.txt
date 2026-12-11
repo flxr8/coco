@@ -1,0 +1,6 @@
+== hybrid (9 questions, 0 errors)
+   correct refusal:      9/9   (by threshold 0, by model 2, no valid sources 0)
+   right chunk retrieved: n/a (no expected URLs in test set)
+   right source cited:    n/a (no expected URLs in test set)
+   total time per question: mean 2.3 s
+   AI model time: mean 0.8 s, min 0.5 s, max 1.5 s

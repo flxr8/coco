@@ -146,3 +146,34 @@ Material for the report.
   vector missed: a small hybrid win.
 - Gemini time 31–84 s per call, ~60 s even for a 42-token refusal: output length doesn't matter, so the delay
   is queueing/thinking on the free tier, not writing. Too slow for a live chatbot.
+- Run of 9 Dec (20 questions × 2 modes, gemini-3.8-flash) is unusable: 29 of 40 rows are 429/503 errors. The
+  `openai` library silently retried each failed call twice (up to 3 requests per question), which wastes a
+  20-per-day quota and may explain part of the earlier long/variable response times. Retries are now off;
+  `evaluate.py` waits 15 s between model calls, stops after 3 errors in a row and can redo single questions (--ids).
+- Threshold 0.6 wrongly refuses two normal questions: housing (0.594) and DigiD vs BSN (0.593).
+- 10 Dec: gemini-4-hydrogen and gemma-4-31b-it both returned 503 ("experiencing high demand"), even for a tiny
+  request, and failed Hydrogen calls counted towards the 20-per-day limit. The free Gemini tier is too unreliable for evaluation
+  runs. `evaluate.py` now stops at the first error by default (--max-errors).
+- First complete run (10 Dec, Groq openai/gpt-oss-120b, 20 questions × 2 modes, 0 errors, ~1 s per model call).
+  Correct refusals: vector 17/20, hybrid 15/20. The difference is NOT search quality: gpt-oss wrote 【3】
+  instead of [3] for q001 and q013 in hybrid, so our check found no citation and refused. Fixed in check_sources.
+- Remaining wrong refusals in both modes: q009 and q010 (threshold 0.6, although the right chunks were found) and
+  q019 (correct medication answer, but the model gave no citation at all).
+- A valid citation does not mean the claim is supported. Unsupported or over-general content: q001 (procedure for highly
+  skilled migrants given as valid for everyone), q008 (status-holder checklist given to everyone), q018 (savings
+  amount calculated by the model), q020 (KPN/Vodafone/T-Mobile are not in the cited chunk). Not visible in the refusal score.
+- Changes after that run: MIN_SCORE 0.6 → 0.55, and stricter prompt rules 1 (no added names/amounts/calculations),
+  2 (cite every sentence), 4 (never predict an application outcome) and 5 (name the group a rule applies to).
+  Re-run of the 9 affected questions, hybrid: refusals 9/9. NOTE: tuned on these same questions, so not a fair score.
+  Fixed: q009, q010, q019, q020 (no more invented providers), q018 (no invented total). Asylum still refused, now by the
+  model and with the right desk (IND). Not fixed: q008 still gives the status-holder checklist to everyone,
+  q001 only partly separates highly skilled migrants from others. Prompt rules alone don't solve the group problem.
+- LLM_REASONING_EFFORT=medium (one run each): q008 fixed (no more status-holder items), q001 worse (highly-skilled-migrant
+  procedure for everyone, no group mentioned). Model time still 1.3–2.3 s, total tokens per question ~2,000–2,500.
+  q001's useful chunks are all about highly skilled migrants/researchers, so this is a retrieval/data gap + missing
+  user profile, not something more reasoning solves.
+- Search comparison without AI model (`compare_search.py`, 14 questions with expected URLs from
+  poc-managed/testset_draft.jsonl): right page first: vector 12/14, hybrid 10/14; in top 6: 14/14 for both; MRR 0.89 vs 0.79.
+  10 questions equal, hybrid worse on 3 (largest: Dutch GP question, rank 1 → 4), better on 1. Small sample, but the expected
+  URLs were found by keyword search, which if anything favours hybrid. Conclusion for now: vector is the default (HYBRID=false).
+  Likely cause for non-English questions: English keyword rules on English chunks match few useful words, so RRF adds noise.

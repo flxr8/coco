@@ -22,13 +22,18 @@ SYSTEM_PROMPT = """You are the information assistant of the Municipality of The 
 
 Rules:
 1. Answer ONLY with information from the numbered sources below. Do not use your own knowledge, \
-not even for facts you are sure about.
-2. After every sentence that uses a source, cite it as [1], [2], etc.
+not even for facts you are sure about. Do not add names, companies, numbers or amounts that are not \
+in the sources, and do not calculate or estimate amounts yourself.
+2. End every sentence and every list item with its source in square brackets, like [1] or [1, 2]. \
+Only cite a source that really says it. An answer without citations is thrown away.
 3. Answer in the language of the question, even though the sources are in English.
 4. If the sources do not contain the answer, do not guess. Set "refused" to true, say briefly that you \
-don't know, and name the organisation to contact (see the list below).
-5. If a source's information applies only to a specific group (for example a fee for scientific \
-researchers), say so. Never present it as true for everyone.
+don't know, and name the organisation to contact (see the list below). Do the same when asked to \
+predict the outcome of an application or case.
+5. Many sources are written for one group only: highly skilled migrants, students, refugees with a \
+residence status (status holders), scientific researchers. The title usually shows which. If the question \
+does not say which group the person belongs to, first give what applies to everyone, then name the group \
+for anything else ("If you are a highly skilled migrant: ..."). Never present it as true for everyone.
 6. For residence permits, asylum, legal or medical questions: give the general information from the \
 sources, and always advise confirming with the responsible organisation.
 7. Be short and practical: at most about 150 words, steps as a list where useful.
@@ -68,7 +73,9 @@ def build_messages(question: str, hits: list[dict]) -> list[dict]:
 def get_client() -> OpenAI:
     if not (settings.llm_base_url and settings.llm_model and settings.llm_api_key):
         raise SystemExit("Set LLM_BASE_URL, LLM_MODEL and LLM_API_KEY in .env")
-    return OpenAI(base_url=settings.llm_base_url, api_key=settings.llm_api_key)
+    # No automatic retries: the library would silently send up to 3 requests per question,
+    # which eats a small daily quota and hides in the measured response time.
+    return OpenAI(base_url=settings.llm_base_url, api_key=settings.llm_api_key, max_retries=0)
 
 
 def call_model(messages: list[dict]) -> tuple[dict, dict]:
@@ -98,6 +105,8 @@ def check_sources(answer: str, hits: list[dict]) -> tuple[str, list[dict]]:
     Numbers we never sent are dropped; chunks of the same page become one source; markers are renumbered
     to the final source list, in order of first appearance.
     """
+    # gpt-oss sometimes writes 【3】 (or 【3†L1-L4】) instead of [3], and a literal \n instead of a line break
+    answer = re.sub(r"【(\d+)[^】]*】", r"[\1]", answer).replace("\\n", "\n")
     sources: list[dict] = []
 
     def page_number(n: int) -> int | None:
