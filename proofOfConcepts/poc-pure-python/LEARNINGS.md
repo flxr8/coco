@@ -177,3 +177,7 @@ Material for the report.
   10 questions equal, hybrid worse on 3 (largest: Dutch GP question, rank 1 → 4), better on 1. Small sample, but the expected
   URLs were found by keyword search, which if anything favours hybrid. Conclusion for now: vector is the default (HYBRID=false).
   Likely cause for non-English questions: English keyword rules on English chunks match few useful words, so RRF adds noise.
+- Full run 11 Dec 12:43 (gpt-oss-120b, medium, threshold 0.55, both modes): 0 errors, refusals 20/20 in both modes (tuned on these
+  questions, so not a fair score). New error: q016 vector answered an English question in Dutch (rule 3 broken).
+  Still wrong: q001 vector and q008 hybrid give group-specific steps to everyone; q018 vector gives the student budget as general.
+- `format_results.py` turns an evaluation CSV into a readable Markdown report.
